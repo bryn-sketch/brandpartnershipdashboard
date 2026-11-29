@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:24:38.179Z",
+  "generatedAt": "2026-11-29T17:28:22.850Z",
   "clients": [
     {
       "slug": "vadali",
@@ -18,63 +18,63 @@
         "affiliate": 1
       },
       "campaignStartAt": 1777881600000,
-      "monthsActive": 6.8,
+      "monthsActive": 6.9,
       "lastActivityAt": 1795640121913,
       "agingBrands": [
         {
           "name": "Modern Day Wife",
           "status": "meetings",
-          "daysSince": 97
+          "daysSince": 98
         },
         {
           "name": "Fountain Life",
           "status": "follow up",
-          "daysSince": 97
+          "daysSince": 98
         },
         {
           "name": "Melissa Wood Health",
           "status": "follow up",
-          "daysSince": 94
+          "daysSince": 95
         },
         {
           "name": "Thrive Well https://www.thrivewellexperiences.com/",
           "status": "in communication",
-          "daysSince": 73
+          "daysSince": 74
         },
         {
           "name": "Deecode Media House / EyvaX Potential Paid Partnership",
           "status": "in communication",
-          "daysSince": 63
+          "daysSince": 64
         },
         {
           "name": "KLY Event - Art Basel",
           "status": "in communication",
-          "daysSince": 36
+          "daysSince": 37
         },
         {
           "name": "HERS Conference",
           "status": "in communication",
-          "daysSince": 36
+          "daysSince": 37
         },
         {
           "name": "Global Longevity Association",
           "status": "in communication",
-          "daysSince": 35
+          "daysSince": 36
         },
         {
           "name": "Human Longevity (HLI)",
           "status": "in communication",
-          "daysSince": 25
+          "daysSince": 26
         },
         {
           "name": "Alloy Women's Health",
           "status": "in communication",
-          "daysSince": 25
+          "daysSince": 26
         },
         {
           "name": "DriveShop",
           "status": "in communication",
-          "daysSince": 24
+          "daysSince": 25
         }
       ],
       "isAging": true,
@@ -168,157 +168,157 @@
         {
           "name": "Coterie",
           "status": "follow up",
-          "daysSince": 102
+          "daysSince": 103
         },
         {
           "name": "Earth Mama",
           "status": "follow up",
-          "daysSince": 102
+          "daysSince": 103
         },
         {
           "name": "Baby Bjorn",
           "status": "follow up",
-          "daysSince": 102
+          "daysSince": 103
         },
         {
           "name": "Highlights",
           "status": "follow up",
-          "daysSince": 101
+          "daysSince": 102
         },
         {
           "name": "TJX (HomeGoods, Homesense, etc.)",
           "status": "follow up",
-          "daysSince": 101
+          "daysSince": 102
         },
         {
           "name": "Doona",
           "status": "follow up",
-          "daysSince": 101
+          "daysSince": 102
         },
         {
           "name": "Mushie",
           "status": "follow up",
-          "daysSince": 101
+          "daysSince": 102
         },
         {
           "name": "The Container Store",
           "status": "in communication",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Harppa",
           "status": "in communication",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "KitchenAid",
           "status": "follow up",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Naples Botanical Garden",
           "status": "follow up",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Brightberry",
           "status": "in communication",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Toki play mats",
           "status": "in communication",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Oeuf",
           "status": "follow up",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Bumkins",
           "status": "follow up",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "UpSeat",
           "status": "in communication",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Solly Baby",
           "status": "follow up",
-          "daysSince": 98
+          "daysSince": 99
         },
         {
           "name": "Old Navy",
           "status": "follow up",
-          "daysSince": 88
+          "daysSince": 89
         },
         {
           "name": "Honest / Honest Baby",
           "status": "follow up",
-          "daysSince": 88
+          "daysSince": 89
         },
         {
           "name": "Kohls",
           "status": "follow up",
-          "daysSince": 88
+          "daysSince": 89
         },
         {
           "name": "FisherPrice",
           "status": "follow up",
-          "daysSince": 88
+          "daysSince": 89
         },
         {
           "name": "Cadootz",
           "status": "in communication",
-          "daysSince": 88
+          "daysSince": 89
         },
         {
           "name": "Nuby",
           "status": "in communication",
-          "daysSince": 87
+          "daysSince": 88
         },
         {
           "name": "Sticker Box",
           "status": "in communication",
-          "daysSince": 86
+          "daysSince": 87
         },
         {
           "name": "Lovesac",
           "status": "follow up",
-          "daysSince": 86
+          "daysSince": 87
         },
         {
           "name": "Playhouse MD",
           "status": "in communication",
-          "daysSince": 65
+          "daysSince": 66
         },
         {
           "name": "Lansinoh",
           "status": "follow up",
-          "daysSince": 65
+          "daysSince": 66
         },
         {
           "name": "Melissa & Doug",
           "status": "follow up",
-          "daysSince": 65
+          "daysSince": 66
         },
         {
           "name": "Pottery Barn Kids",
           "status": "follow up",
-          "daysSince": 65
+          "daysSince": 66
         },
         {
           "name": "Yoto",
           "status": "follow up",
-          "daysSince": 65
+          "daysSince": 66
         },
         {
           "name": "Momcozy",
           "status": "in communication",
-          "daysSince": 30
+          "daysSince": 31
         }
       ],
       "isAging": true,
@@ -407,17 +407,17 @@
         {
           "name": "Koalendar",
           "status": "follow up",
-          "daysSince": 107
+          "daysSince": 108
         },
         {
           "name": "PairEyewear",
           "status": "follow up",
-          "daysSince": 107
+          "daysSince": 108
         },
         {
           "name": "HelloFresh",
           "status": "follow up",
-          "daysSince": 107
+          "daysSince": 108
         }
       ],
       "isAging": true,
