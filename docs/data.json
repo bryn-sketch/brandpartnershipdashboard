@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:42:02.437Z",
+  "generatedAt": "2026-12-07T22:35:11.248Z",
   "clients": [
     {
       "slug": "vadali",
@@ -21,87 +21,87 @@
         {
           "name": "Thrive Well https://www.thrivewellexperiences.com/",
           "status": "in communication",
-          "daysSince": 81
+          "daysSince": 83
         },
         {
           "name": "Deecode Media House / EyvaX Potential Paid Partnership",
           "status": "in communication",
-          "daysSince": 71
+          "daysSince": 73
         },
         {
           "name": "KLY Event - Art Basel",
           "status": "in communication",
-          "daysSince": 44
+          "daysSince": 46
         },
         {
           "name": "HERS Conference",
           "status": "in communication",
-          "daysSince": 44
+          "daysSince": 46
         },
         {
           "name": "Global Longevity Association",
           "status": "in communication",
-          "daysSince": 43
+          "daysSince": 45
         },
         {
           "name": "Human Longevity (HLI)",
           "status": "in communication",
-          "daysSince": 33
+          "daysSince": 34
         },
         {
           "name": "Alloy Women's Health",
           "status": "in communication",
-          "daysSince": 33
+          "daysSince": 34
         },
         {
           "name": "DriveShop",
           "status": "in communication",
-          "daysSince": 32
+          "daysSince": 33
         },
         {
           "name": "Longevity Docs",
           "status": "in communication",
-          "daysSince": 24
+          "daysSince": 26
         },
         {
           "name": "A4M Women's Health Summit",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "A4M Longevity SpringFest",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "SF HealthTech Summit",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "Younger 2027",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "A4M Longevity Fest",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "Longevity Global Summit",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "CES 2027",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         },
         {
           "name": "Milken Institute Global Conference",
           "status": "in communication",
-          "daysSince": 22
+          "daysSince": 24
         }
       ],
       "isAging": true,
@@ -189,163 +189,163 @@
         "affiliate": 9
       },
       "campaignStartAt": 1768348800000,
-      "monthsActive": 10.7,
+      "monthsActive": 10.8,
       "lastActivityAt": 1793289392507,
       "agingBrands": [
         {
+          "name": "Highlights",
+          "status": "follow up",
+          "daysSince": 111
+        },
+        {
           "name": "Coterie",
           "status": "follow up",
-          "daysSince": 110
+          "daysSince": 111
         },
         {
           "name": "Earth Mama",
           "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "Baby Bjorn",
-          "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "Highlights",
-          "status": "follow up",
-          "daysSince": 109
-        },
-        {
-          "name": "TJX (HomeGoods, Homesense, etc.)",
-          "status": "follow up",
-          "daysSince": 109
+          "daysSince": 111
         },
         {
           "name": "Doona",
           "status": "follow up",
-          "daysSince": 109
+          "daysSince": 111
         },
         {
           "name": "Mushie",
           "status": "follow up",
-          "daysSince": 109
+          "daysSince": 111
+        },
+        {
+          "name": "Baby Bjorn",
+          "status": "follow up",
+          "daysSince": 111
+        },
+        {
+          "name": "TJX (HomeGoods, Homesense, etc.)",
+          "status": "follow up",
+          "daysSince": 110
         },
         {
           "name": "The Container Store",
           "status": "in communication",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Harppa",
           "status": "in communication",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "KitchenAid",
           "status": "follow up",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Naples Botanical Garden",
           "status": "follow up",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Brightberry",
           "status": "in communication",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Toki play mats",
           "status": "in communication",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Oeuf",
           "status": "follow up",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Bumkins",
           "status": "follow up",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "UpSeat",
           "status": "in communication",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Solly Baby",
           "status": "follow up",
-          "daysSince": 106
+          "daysSince": 108
         },
         {
           "name": "Old Navy",
           "status": "follow up",
-          "daysSince": 96
-        },
-        {
-          "name": "Honest / Honest Baby",
-          "status": "follow up",
-          "daysSince": 96
-        },
-        {
-          "name": "Kohls",
-          "status": "follow up",
-          "daysSince": 96
+          "daysSince": 98
         },
         {
           "name": "FisherPrice",
           "status": "follow up",
-          "daysSince": 96
+          "daysSince": 98
         },
         {
           "name": "Cadootz",
           "status": "in communication",
-          "daysSince": 96
+          "daysSince": 98
+        },
+        {
+          "name": "Honest / Honest Baby",
+          "status": "follow up",
+          "daysSince": 97
+        },
+        {
+          "name": "Kohls",
+          "status": "follow up",
+          "daysSince": 97
         },
         {
           "name": "Nuby",
           "status": "in communication",
-          "daysSince": 95
+          "daysSince": 96
         },
         {
           "name": "Sticker Box",
           "status": "in communication",
-          "daysSince": 94
+          "daysSince": 95
         },
         {
           "name": "Lovesac",
           "status": "follow up",
-          "daysSince": 94
+          "daysSince": 95
         },
         {
           "name": "Playhouse MD",
           "status": "in communication",
-          "daysSince": 73
+          "daysSince": 74
         },
         {
           "name": "Lansinoh",
           "status": "follow up",
-          "daysSince": 73
+          "daysSince": 74
         },
         {
           "name": "Melissa & Doug",
           "status": "follow up",
-          "daysSince": 73
+          "daysSince": 74
         },
         {
           "name": "Pottery Barn Kids",
           "status": "follow up",
-          "daysSince": 73
+          "daysSince": 74
         },
         {
           "name": "Yoto",
           "status": "follow up",
-          "daysSince": 73
+          "daysSince": 74
         },
         {
           "name": "Momcozy",
           "status": "in communication",
-          "daysSince": 38
+          "daysSince": 39
         }
       ],
       "isAging": true,
@@ -434,17 +434,17 @@
         {
           "name": "Koalendar",
           "status": "follow up",
-          "daysSince": 115
+          "daysSince": 116
         },
         {
           "name": "PairEyewear",
           "status": "follow up",
-          "daysSince": 115
+          "daysSince": 116
         },
         {
           "name": "HelloFresh",
           "status": "follow up",
-          "daysSince": 115
+          "daysSince": 116
         }
       ],
       "isAging": true,
