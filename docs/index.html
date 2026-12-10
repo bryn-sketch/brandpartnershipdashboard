@@ -32,6 +32,7 @@
   .card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:16px}
   .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:2px;display:flex;align-items:center;gap:10px}
   .eyebrow .tag-pill{font-size:10.5px;font-weight:600;letter-spacing:.02em;text-transform:none;padding:3px 10px;border-radius:20px;background:var(--sky);color:var(--sky-text)}
+  .eyebrow .tag-pill.green{background:var(--green-pill);color:var(--green-text)}
   .sub{font-size:13px;color:var(--muted);margin-bottom:16px}
 
   .banner{background:linear-gradient(90deg,#f2f5ef 0%,#eef2ea 55%,#e8ebe4 100%);border:1px solid var(--line);border-radius:14px;padding:38px 40px;margin-bottom:16px;position:relative;overflow:hidden}
@@ -40,7 +41,7 @@
   .seal{position:absolute;right:34px;top:50%;transform:translateY(-50%);width:92px;height:92px;border-radius:50%;border:1.5px solid var(--accent-line);display:flex;align-items:center;justify-content:center;font-family:'Bodoni Moda',serif;font-size:11px;letter-spacing:.16em;color:#6f7b6c;text-align:center}
   @media(max-width:640px){.seal{display:none}}
 
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
   @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:480px){.stats{grid-template-columns:1fr}}
   .stat{border:1px solid var(--line);border-radius:11px;padding:14px 16px;background:var(--shell)}
@@ -48,37 +49,21 @@
   .stat .num{font-family:'Bodoni Moda',serif;font-size:30px;font-weight:600;line-height:1}
   .stat .lbl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:8px}
   .stat .sub2{font-size:11.5px;color:var(--muted);margin-top:3px}
-  .chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}
-  .chip{font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
 
   table{width:100%;border-collapse:collapse;font-size:13px}
-  thead th{text-align:left;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 10px 10px;white-space:nowrap}
+  thead th{text-align:left;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 10px 8px;white-space:nowrap}
+  thead tr.group-row th{padding-bottom:4px;border-bottom:1px solid var(--line)}
   thead th .underline{display:block;width:22px;height:2px;border-radius:2px;margin-bottom:7px}
   thead th.r,tbody td.r{text-align:right}
   thead th.c,tbody td.c{text-align:center}
   tbody td{padding:12px 10px;border-bottom:1px solid #f1f1f2;vertical-align:middle;white-space:nowrap}
-  tbody tr.client-row{cursor:pointer}
-  tbody tr.client-row:hover{background:var(--shell)}
+  tbody tr:hover{background:var(--shell)}
   tbody tr:last-child td{border-bottom:none}
   .acct{font-weight:600}
-  .acct .caret{display:inline-block;margin-right:6px;color:var(--muted);transition:transform .15s}
-  tr.expanded .caret{transform:rotate(90deg)}
   .num-c{font-weight:700;font-variant-numeric:tabular-nums}
-  .n-lilac{color:var(--lilac-text)} .n-sky{color:var(--sky-text)} .n-pink{color:var(--pink-text)}
-  .n-peach{color:var(--peach-text)} .n-mint{color:var(--mint-text)} .n-green{color:var(--green-text)}
-  .flag{color:var(--peach-text);font-weight:600}
+  .n-sky{color:var(--sky-text)} .n-peach{color:var(--peach-text)} .n-green{color:var(--green-text)}
   .ok{color:var(--muted)}
-  .gap-flag{color:var(--peach-text);font-size:11px;font-weight:600}
   .table-wrap{overflow-x:auto}
-
-  .detail-row td{background:var(--shell);white-space:normal;padding:18px 20px}
-  .detail-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  @media(max-width:900px){.detail-cols{grid-template-columns:1fr}}
-  .detail-col h4{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
-  .detail-item{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin-bottom:7px;font-size:12.5px}
-  .detail-item .di-name{font-weight:600}
-  .detail-item .di-meta{color:var(--muted);font-size:11.5px;margin-top:2px}
-  .detail-empty{font-size:12px;color:var(--muted);font-style:italic}
 
   .not-started{font-size:12.5px;color:var(--muted);margin-top:4px}
   .not-started b{color:var(--ink);font-weight:600}
@@ -106,29 +91,40 @@
   </div>
 
   <div class="card">
-    <div class="eyebrow">All Clients <span class="tag-pill" id="client-count-pill"></span></div>
-    <div class="sub">Totals across every active partnership client.</div>
-    <div class="stats" id="summary-stats"></div>
+    <div class="eyebrow">4-Week Run Rate <span class="tag-pill" id="client-count-pill-4w"></span></div>
+    <div class="sub">Rolling 28 days, across every active partnership client.</div>
+    <div class="stats" id="stats-4w"></div>
+  </div>
+
+  <div class="card">
+    <div class="eyebrow">Entire Campaign Run Rate <span class="tag-pill green" id="client-count-pill-all"></span></div>
+    <div class="sub">Current snapshot, across every active partnership client.</div>
+    <div class="stats" id="stats-all"></div>
   </div>
 
   <div class="card">
     <div class="eyebrow">Per Client</div>
-    <div class="sub">Sorted by value secured, highest first. Click a row for secured / pending / stalled detail.</div>
+    <div class="sub">Sorted by total value secured (entire campaign), highest first.</div>
     <div class="table-wrap">
       <table>
         <thead>
+          <tr class="group-row">
+            <th></th>
+            <th colspan="4" class="c"><span class="underline" style="background:var(--sky-text);margin:0 auto 4px"></span>4-Week Run Rate</th>
+            <th colspan="4" class="c"><span class="underline" style="background:var(--green-text);margin:0 auto 4px"></span>Entire Campaign Run Rate</th>
+            <th></th>
+          </tr>
           <tr>
             <th>Client</th>
+            <th class="c">In conversation</th>
+            <th class="c">Deal pending</th>
+            <th class="c">Secured</th>
+            <th class="r">Total</th>
+            <th class="c">In conversation</th>
+            <th class="c">Deal pending</th>
+            <th class="c">Secured</th>
+            <th class="r">Total</th>
             <th class="r">Months active</th>
-            <th class="c"><span class="underline" style="background:var(--lilac-text)"></span>Outreach</th>
-            <th class="c"><span class="underline" style="background:var(--sky-text)"></span>In conversation</th>
-            <th class="c"><span class="underline" style="background:var(--peach-text)"></span>Deal pending</th>
-            <th class="c"><span class="underline" style="background:var(--green-text)"></span>Secured</th>
-            <th class="r">Paid $</th>
-            <th class="r">Gifted $</th>
-            <th class="r">Total $</th>
-            <th class="r">Last activity</th>
-            <th class="r">Gaps</th>
           </tr>
         </thead>
         <tbody id="roster-body"></tbody>
@@ -143,114 +139,42 @@
 
 <script>
 const money = (n) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(n || 0);
-const daysAgo = (ms) => ms ? Math.floor((Date.now() - ms) / 86400000) : null;
-const fmtAgo = (ms) => {
-  const d = daysAgo(ms);
-  if (d === null) return '—';
-  if (d <= 0) return 'today';
-  if (d === 1) return '1 day ago';
-  return `${d} days ago`;
-};
-const fmtDate = (ms) => ms ? new Date(ms).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }) : '—';
-const typeChips = (counts) => Object.entries(counts || {}).map(([type, n]) => `<span class="chip">${n} ${type.toLowerCase()}</span>`).join('');
 
-function renderSummary(d) {
-  const t = d.allClientTotals;
-  document.getElementById('client-count-pill').textContent = `${d.clients.length} client${d.clients.length === 1 ? '' : 's'}`;
-
-  const momDelta = t.securedThisMonth - t.securedLastMonth;
-  const momNote = `${momDelta >= 0 ? '▲' : '▼'} ${Math.abs(momDelta)} vs last month (${t.securedLastMonth})`;
-
+function renderWindowStats(elId, w) {
   const tiles = [
-    { color: 'var(--ink)', num: money(t.valueSecured), lbl: 'Value secured', sub: 'Paid + gifted, every secured deal' },
-    { color: 'var(--green-text)', num: t.securedCount, lbl: 'Deals secured', sub: '', chips: t.securedTypeCounts },
-    { color: 'var(--peach-text)', num: t.dealPending, lbl: 'Deals pending', sub: 'Closest to closing' },
-    { color: 'var(--sky-text)', num: t.inConversation, lbl: 'In conversation', sub: 'Pipeline actually moving' },
-    { color: 'var(--mint-text)', num: t.securedThisMonth, lbl: 'Secured this month', sub: momNote },
-    { color: 'var(--peach-text)', num: t.needsAttention, lbl: 'Needs attention', sub: 'No update in 21+ days' },
+    { color: 'var(--sky-text)', num: w.inConversation, lbl: 'In conversation', sub: 'Pipeline actually moving' },
+    { color: 'var(--peach-text)', num: w.dealPending, lbl: 'Deal pending', sub: 'Closest to closing' },
+    { color: 'var(--green-text)', num: w.secured, lbl: 'Secured', sub: 'Deals landed' },
+    { color: 'var(--ink)', num: money(w.total), lbl: 'Total', sub: 'Paid + gifted, every secured deal' },
   ];
-
-  document.getElementById('summary-stats').innerHTML = tiles.map(tile => `
+  document.getElementById(elId).innerHTML = tiles.map(t => `
     <div class="stat">
-      <div class="bar" style="background:${tile.color}"></div>
-      <div class="num" style="color:${tile.color}">${tile.num}</div>
-      <div class="lbl">${tile.lbl}</div>
-      <div class="sub2">${tile.sub}</div>
-      ${tile.chips ? `<div class="chips">${typeChips(tile.chips)}</div>` : ''}
+      <div class="bar" style="background:${t.color}"></div>
+      <div class="num" style="color:${t.color}">${t.num}</div>
+      <div class="lbl">${t.lbl}</div>
+      <div class="sub2">${t.sub}</div>
     </div>
   `).join('');
-}
-
-function renderDetail(c) {
-  const list = (items, render, emptyText) => items.length
-    ? items.map(render).join('')
-    : `<div class="detail-empty">${emptyText}</div>`;
-
-  const secured = list(c.securedList, (s) => `
-    <div class="detail-item">
-      <div class="di-name">${s.name}</div>
-      <div class="di-meta">${s.types.join(', ') || 'type not set'} · ${money(s.paidValue)} paid / ${money(s.giftedValue)} gifted · secured ${fmtDate(s.securedAt)}</div>
-    </div>
-  `, 'Nothing secured yet.');
-
-  const pending = list(c.pendingList, (p) => `
-    <div class="detail-item">
-      <div class="di-name">${p.name}</div>
-      <div class="di-meta">${p.types.join(', ') || 'type not set'} · ${p.daysSinceUpdate === null ? 'no update logged' : p.daysSinceUpdate + ' days since update'}</div>
-    </div>
-  `, 'No deals pending.');
-
-  const stalled = list(c.stalledList, (s) => `
-    <div class="detail-item">
-      <div class="di-name">${s.name}</div>
-      <div class="di-meta">${s.status} · ${s.daysSinceUpdate} days since update</div>
-    </div>
-  `, 'Nothing stalled — everything active has moved in the last 3 weeks.');
-
-  return `
-    <div class="detail-cols">
-      <div class="detail-col"><h4>Secured</h4>${secured}</div>
-      <div class="detail-col"><h4>Deal pending</h4>${pending}</div>
-      <div class="detail-col"><h4>Stalled</h4>${stalled}</div>
-    </div>
-  `;
 }
 
 function renderRoster(d) {
   const body = document.getElementById('roster-body');
   const cell = (n, cls) => `<span class="num-c ${cls}">${n}</span>`;
 
-  body.innerHTML = d.clients.map((c, i) => {
-    const gaps = [];
-    if (c.dataGaps.noValue) gaps.push(`${c.dataGaps.noValue} no value`);
-    if (c.dataGaps.typeNotNarrowed) gaps.push(`${c.dataGaps.typeNotNarrowed} type not narrowed`);
-    const rowId = `detail-${i}`;
-    return `
-    <tr class="client-row" data-target="${rowId}">
-      <td class="acct"><span class="caret">▸</span>${c.name}</td>
-      <td class="r">${c.monthsActive === null ? '—' : c.monthsActive + ' mo'}</td>
-      <td class="c">${cell(c.counts.outreach, 'n-lilac')}</td>
-      <td class="c">${cell(c.counts.inConversation, 'n-sky')}</td>
-      <td class="c">${cell(c.counts.dealPending, 'n-peach')}</td>
-      <td class="c">${cell(c.counts.secured, 'n-green')}${c.counts.secured ? `<div class="chips" style="justify-content:center">${typeChips(c.securedTypeCounts)}</div>` : ''}</td>
-      <td class="r">${money(c.paidValueTotal)}</td>
-      <td class="r">${money(c.giftedValueTotal)}</td>
-      <td class="r num-c">${money(c.totalValueSecured)}</td>
-      <td class="r ${c.stalledCount ? 'flag' : 'ok'}">${fmtAgo(c.lastActivityAt)}${c.stalledCount ? ` ⚑ ${c.stalledCount} stalled` : ''}</td>
-      <td class="r">${gaps.length ? `<span class="gap-flag">${gaps.join(', ')}</span>` : '<span class="ok">—</span>'}</td>
+  body.innerHTML = d.clients.map((c) => `
+    <tr>
+      <td class="acct">${c.name}</td>
+      <td class="c">${cell(c.last28d.inConversation, 'n-sky')}</td>
+      <td class="c">${cell(c.last28d.dealPending, 'n-peach')}</td>
+      <td class="c">${cell(c.last28d.secured, 'n-green')}</td>
+      <td class="r num-c">${money(c.last28d.total)}</td>
+      <td class="c">${cell(c.allTime.inConversation, 'n-sky')}</td>
+      <td class="c">${cell(c.allTime.dealPending, 'n-peach')}</td>
+      <td class="c">${cell(c.allTime.secured, 'n-green')}</td>
+      <td class="r num-c">${money(c.allTime.total)}</td>
+      <td class="r ok">${c.monthsActive === null ? '—' : c.monthsActive + ' mo'}</td>
     </tr>
-    <tr class="detail-row" id="${rowId}" style="display:none"><td colspan="11">${renderDetail(c)}</td></tr>
-  `;
-  }).join('');
-
-  body.querySelectorAll('tr.client-row').forEach((row) => {
-    row.addEventListener('click', () => {
-      const detail = document.getElementById(row.dataset.target);
-      const open = detail.style.display !== 'none';
-      detail.style.display = open ? 'none' : '';
-      row.classList.toggle('expanded', !open);
-    });
-  });
+  `).join('');
 
   const notStartedEl = document.getElementById('not-started-line');
   notStartedEl.innerHTML = d.notStarted.length
@@ -269,7 +193,11 @@ async function load() {
   try {
     const res = await fetch(`./data.json?_=${Date.now()}`);
     const data = await res.json();
-    renderSummary(data);
+    const count = `${data.clients.length} client${data.clients.length === 1 ? '' : 's'}`;
+    document.getElementById('client-count-pill-4w').textContent = `rolling 28 days · ${count}`;
+    document.getElementById('client-count-pill-all').textContent = `current snapshot · ${count}`;
+    renderWindowStats('stats-4w', data.allClientTotals.last28d);
+    renderWindowStats('stats-all', data.allClientTotals.allTime);
     renderRoster(data);
     const generated = new Date(data.generatedAt);
     const stale = (Date.now() - generated.getTime()) > 1000 * 60 * 60 * 6;

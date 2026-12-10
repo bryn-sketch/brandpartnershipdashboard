@@ -48,21 +48,22 @@ async function main() {
     console.log(`  ${client.name}: ${metrics.counts.secured} secured ($${metrics.totalValueSecured}), ${metrics.counts.dealPending} pending, ${metrics.counts.inConversation} in conversation.`);
   }
 
-  clients.sort((a, b) => b.totalValueSecured - a.totalValueSecured);
+  clients.sort((a, b) => b.allTime.total - a.allTime.total);
 
+  const sumWindow = (window, key) => sumAllClients(clients, (c) => c[window][key]);
   const allClientTotals = {
-    valueSecured: sumAllClients(clients, (c) => c.totalValueSecured),
-    securedCount: sumAllClients(clients, (c) => c.counts.secured),
-    securedTypeCounts: clients.reduce((totals, c) => {
-      for (const [type, n] of Object.entries(c.securedTypeCounts)) totals[type] = (totals[type] || 0) + n;
-      return totals;
-    }, {}),
-    dealPending: sumAllClients(clients, (c) => c.counts.dealPending),
-    inConversation: sumAllClients(clients, (c) => c.counts.inConversation),
-    outreach: sumAllClients(clients, (c) => c.counts.outreach),
-    securedThisMonth: sumAllClients(clients, (c) => c.securedThisMonth),
-    securedLastMonth: sumAllClients(clients, (c) => c.securedLastMonth),
-    needsAttention: sumAllClients(clients, (c) => c.stalledCount),
+    last28d: {
+      inConversation: sumWindow("last28d", "inConversation"),
+      dealPending: sumWindow("last28d", "dealPending"),
+      secured: sumWindow("last28d", "secured"),
+      total: sumWindow("last28d", "total"),
+    },
+    allTime: {
+      inConversation: sumWindow("allTime", "inConversation"),
+      dealPending: sumWindow("allTime", "dealPending"),
+      secured: sumWindow("allTime", "secured"),
+      total: sumWindow("allTime", "total"),
+    },
   };
 
   const data = {

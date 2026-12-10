@@ -60,10 +60,7 @@ function monthsActive(startMs, now) {
   return Math.max(Math.round((days / AVG_DAYS_PER_MONTH) * 10) / 10, 0);
 }
 
-function monthKey(ms) {
-  const d = new Date(ms);
-  return `${d.getUTCFullYear()}-${d.getUTCMonth()}`;
-}
+const ROLLING_WINDOW_DAYS = 28;
 
 function enrichTask(t) {
   const status = t.status && t.status.status ? t.status.status : t.status || "";
@@ -132,7 +129,6 @@ export function computeClientMetrics(client, rawTasks, now = new Date()) {
   const typeCounts = {};
   let noValueGaps = 0;
   let typeNotNarrowedGaps = 0;
-  const securedByMonth = new Map();
   const securedList = [];
 
   for (const t of securedTasks) {
@@ -146,10 +142,6 @@ export function computeClientMetrics(client, rawTasks, now = new Date()) {
     for (const g of groups) typeCounts[g] = (typeCounts[g] || 0) + 1;
 
     const securedAt = t.dealClosed || t.dateDone || null;
-    if (securedAt) {
-      const key = monthKey(securedAt);
-      securedByMonth.set(key, (securedByMonth.get(key) || 0) + 1);
-    }
 
     securedList.push({
       name: t.name,
@@ -161,10 +153,22 @@ export function computeClientMetrics(client, rawTasks, now = new Date()) {
   }
   securedList.sort((a, b) => (b.securedAt || 0) - (a.securedAt || 0));
 
-  const thisMonthKey = monthKey(now.getTime());
-  const lastMonthKey = monthKey(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 1, 1));
-  const securedThisMonth = securedByMonth.get(thisMonthKey) || 0;
-  const securedLastMonth = securedByMonth.get(lastMonthKey) || 0;
+  // Rolling 28-day window ("4-Week Run Rate"). In Conversation / Deal
+  // Pending have no dated "entered this status" event in ClickUp, so the
+  // 28-day figure is a recency proxy: currently in that status AND touched
+  // (date_updated) in the last 28 days. Secured/Total are a true rolling
+  // metric, dated by when the deal actually closed.
+  const rollingCutoffMs = now.getTime() - ROLLING_WINDOW_DAYS * 86400000;
+  const touchedRecently = (t) => t.dateUpdated && t.dateUpdated >= rollingCutoffMs;
+  const securedRecently = (t) => {
+    const at = t.dealClosed || t.dateDone;
+    return at && at >= rollingCutoffMs;
+  };
+  const inConversation28d = inConversationTasks.filter(touchedRecently).length;
+  const dealPending28d = dealPendingTasks.filter(touchedRecently).length;
+  const secured28dTasks = securedTasks.filter(securedRecently);
+  const secured28d = secured28dTasks.length;
+  const total28d = secured28dTasks.reduce((sum, t) => sum + t.paidValue + t.giftedValue, 0);
 
   const pendingList = dealPendingTasks
     .map((t) => ({
@@ -192,6 +196,18 @@ export function computeClientMetrics(client, rawTasks, now = new Date()) {
     name: client.name,
     monthsActive: monthsActive(campaignStartAt, now),
     lastActivityAt,
+    last28d: {
+      inConversation: inConversation28d,
+      dealPending: dealPending28d,
+      secured: secured28d,
+      total: total28d,
+    },
+    allTime: {
+      inConversation: inConversationTasks.length,
+      dealPending: dealPendingTasks.length,
+      secured: securedTasks.length,
+      total: paidValueTotal + giftedValueTotal,
+    },
     counts: {
       outreach: outreachTasks.length,
       inConversation: inConversationTasks.length,
@@ -202,8 +218,6 @@ export function computeClientMetrics(client, rawTasks, now = new Date()) {
     paidValueTotal,
     giftedValueTotal,
     totalValueSecured: paidValueTotal + giftedValueTotal,
-    securedThisMonth,
-    securedLastMonth,
     stalledCount: stalled.length,
     securedList,
     pendingList,
