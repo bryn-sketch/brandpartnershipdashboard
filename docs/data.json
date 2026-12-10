@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-10T15:01:48.925Z",
+  "generatedAt": "2026-12-10T15:19:08.476Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
-    "valueSecured": 370,
-    "securedCount": 17,
-    "securedTypeCounts": {
-      "Speaking": 3,
-      "Gifting": 4,
-      "Affiliate": 1
+    "last28d": {
+      "inConversation": 28,
+      "dealPending": 0,
+      "secured": 1,
+      "total": 250
     },
-    "dealPending": 0,
-    "inConversation": 44,
-    "outreach": 3,
-    "securedThisMonth": 1,
-    "securedLastMonth": 0,
-    "needsAttention": 26
+    "allTime": {
+      "inConversation": 44,
+      "dealPending": 0,
+      "secured": 17,
+      "total": 370
+    }
   },
   "clients": [
     {
@@ -22,6 +21,18 @@
       "name": "Dr. Sam Vaive, Sound Birthing",
       "monthsActive": 1.1,
       "lastActivityAt": 1796765339521,
+      "last28d": {
+        "inConversation": 0,
+        "dealPending": 0,
+        "secured": 1,
+        "total": 250
+      },
+      "allTime": {
+        "inConversation": 0,
+        "dealPending": 0,
+        "secured": 1,
+        "total": 250
+      },
       "counts": {
         "outreach": 0,
         "inConversation": 0,
@@ -34,8 +45,6 @@
       "paidValueTotal": 250,
       "giftedValueTotal": 0,
       "totalValueSecured": 250,
-      "securedThisMonth": 1,
-      "securedLastMonth": 0,
       "stalledCount": 0,
       "securedList": [
         {
@@ -62,6 +71,18 @@
       "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.2,
       "lastActivityAt": 1796912184484,
+      "last28d": {
+        "inConversation": 16,
+        "dealPending": 0,
+        "secured": 0,
+        "total": 0
+      },
+      "allTime": {
+        "inConversation": 25,
+        "dealPending": 0,
+        "secured": 13,
+        "total": 120
+      },
       "counts": {
         "outreach": 1,
         "inConversation": 25,
@@ -76,8 +97,6 @@
       "paidValueTotal": 0,
       "giftedValueTotal": 120,
       "totalValueSecured": 120,
-      "securedThisMonth": 0,
-      "securedLastMonth": 0,
       "stalledCount": 16,
       "securedList": [
         {
@@ -275,6 +294,18 @@
       "name": "Katie Johnson, STR Law",
       "monthsActive": 0.8,
       "lastActivityAt": 1796911876181,
+      "last28d": {
+        "inConversation": 2,
+        "dealPending": 0,
+        "secured": 0,
+        "total": 0
+      },
+      "allTime": {
+        "inConversation": 2,
+        "dealPending": 0,
+        "secured": 0,
+        "total": 0
+      },
       "counts": {
         "outreach": 2,
         "inConversation": 2,
@@ -285,8 +316,6 @@
       "paidValueTotal": 0,
       "giftedValueTotal": 0,
       "totalValueSecured": 0,
-      "securedThisMonth": 0,
-      "securedLastMonth": 0,
       "stalledCount": 0,
       "securedList": [],
       "pendingList": [],
@@ -303,6 +332,18 @@
       "name": "Dr. Tara Harding, Simply You Clinic",
       "monthsActive": 3.5,
       "lastActivityAt": 1796840100991,
+      "last28d": {
+        "inConversation": 10,
+        "dealPending": 0,
+        "secured": 0,
+        "total": 0
+      },
+      "allTime": {
+        "inConversation": 17,
+        "dealPending": 0,
+        "secured": 3,
+        "total": 0
+      },
       "counts": {
         "outreach": 0,
         "inConversation": 17,
@@ -315,8 +356,6 @@
       "paidValueTotal": 0,
       "giftedValueTotal": 0,
       "totalValueSecured": 0,
-      "securedThisMonth": 0,
-      "securedLastMonth": 0,
       "stalledCount": 10,
       "securedList": [
         {
