@@ -1,508 +1,413 @@
 {
-  "generatedAt": "2026-12-09T23:55:42.259Z",
+  "generatedAt": "2026-12-10T14:48:04.548Z",
+  "updateIntervalHours": 3,
+  "allClientTotals": {
+    "valueSecured": 370,
+    "securedCount": 17,
+    "securedTypeCounts": {
+      "Speaking": 3,
+      "Gifting": 4,
+      "Affiliate": 1
+    },
+    "dealPending": 0,
+    "inConversation": 44,
+    "outreach": 3,
+    "securedThisMonth": 1,
+    "securedLastMonth": 0,
+    "needsAttention": 26
+  },
   "clients": [
     {
-      "slug": "vadali",
-      "name": "Dr. Sirisha Vadali, Vadali MD",
-      "totalBrands": 24,
-      "activeCount": 24,
-      "statusCounts": {
-        "in communication": 24,
-        "passed/inactive": 25,
-        "deal secured": 13,
-        "complete": 125,
-        "meeting booked": 1,
-        "outreach begun": 2
+      "folderId": "90119422900",
+      "name": "Dr. Sam Vaive, Sound Birthing",
+      "monthsActive": 1.1,
+      "lastActivityAt": 1796765339521,
+      "counts": {
+        "outreach": 0,
+        "inConversation": 0,
+        "dealPending": 0,
+        "secured": 1
       },
-      "campaignStartAt": 1777881600000,
+      "securedTypeCounts": {
+        "Speaking": 1
+      },
+      "paidValueTotal": 250,
+      "giftedValueTotal": 0,
+      "totalValueSecured": 250,
+      "securedThisMonth": 1,
+      "securedLastMonth": 0,
+      "stalledCount": 0,
+      "securedList": [
+        {
+          "name": "Mommy Care Kit",
+          "types": [
+            "Speaking"
+          ],
+          "paidValue": 250,
+          "giftedValue": 0,
+          "securedAt": 1796232605100
+        }
+      ],
+      "pendingList": [],
+      "stalledList": [],
+      "dataGaps": {
+        "noValue": 0,
+        "typeNotNarrowed": 0
+      },
+      "unknownStatuses": [],
+      "hasStarted": true
+    },
+    {
+      "folderId": "90117930542",
+      "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.2,
-      "lastActivityAt": 1796765364620,
-      "agingBrands": [
+      "lastActivityAt": 1796912184484,
+      "counts": {
+        "outreach": 1,
+        "inConversation": 25,
+        "dealPending": 0,
+        "secured": 13
+      },
+      "securedTypeCounts": {
+        "Speaking": 2,
+        "Gifting": 1,
+        "Affiliate": 1
+      },
+      "paidValueTotal": 0,
+      "giftedValueTotal": 120,
+      "totalValueSecured": 120,
+      "securedThisMonth": 0,
+      "securedLastMonth": 0,
+      "stalledCount": 16,
+      "securedList": [
+        {
+          "name": "Day/Dream Gifting Opportunity",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": 1789722000000
+        },
+        {
+          "name": "Miami Art Week | Dr. Sirisha Vadali - Guest Invitation",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Circle of Red Kickoff Event - Phoenix",
+          "types": [
+            "Speaking"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Women's Midlife Health Summit",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Ciele Cosmetics Lipstick Roulette NYFW activation",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "RPZL NYFW Takeover at Rockefeller Center",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Live Tinted Event",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "SU Magazine",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "HOUSE OF NOVA - NYFW Runway Show",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Dr. Jila Senemar",
+          "types": [],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Slip (silk pillowcases)",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 120,
+          "securedAt": null
+        },
+        {
+          "name": "UCLA Class Guest Speaker",
+          "types": [
+            "Speaking"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        },
+        {
+          "name": "Zoefull",
+          "types": [
+            "Affiliate"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
+        }
+      ],
+      "pendingList": [],
+      "stalledList": [
+        {
+          "name": "Modern Day Wife",
+          "status": "meeting booked",
+          "daysSinceUpdate": 108
+        },
         {
           "name": "Thrive Well https://www.thrivewellexperiences.com/",
           "status": "in communication",
-          "daysSince": 85
+          "daysSinceUpdate": 85
         },
         {
           "name": "Deecode Media House / EyvaX Potential Paid Partnership",
           "status": "in communication",
-          "daysSince": 75
+          "daysSinceUpdate": 75
         },
         {
           "name": "KLY Event - Art Basel",
           "status": "in communication",
-          "daysSince": 48
+          "daysSinceUpdate": 48
         },
         {
           "name": "HERS Conference",
           "status": "in communication",
-          "daysSince": 48
+          "daysSinceUpdate": 48
         },
         {
           "name": "Global Longevity Association",
           "status": "in communication",
-          "daysSince": 47
+          "daysSinceUpdate": 47
         },
         {
           "name": "Human Longevity (HLI)",
           "status": "in communication",
-          "daysSince": 36
+          "daysSinceUpdate": 37
         },
         {
           "name": "Alloy Women's Health",
           "status": "in communication",
-          "daysSince": 36
+          "daysSinceUpdate": 37
         },
         {
           "name": "Longevity Docs",
           "status": "in communication",
-          "daysSince": 28
+          "daysSinceUpdate": 28
         },
         {
           "name": "A4M Women's Health Summit",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         },
         {
           "name": "A4M Longevity SpringFest",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         },
         {
           "name": "SF HealthTech Summit",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         },
         {
           "name": "Younger 2027",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         },
         {
           "name": "A4M Longevity Fest",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         },
         {
           "name": "Longevity Global Summit",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         },
         {
           "name": "CES 2027",
           "status": "in communication",
-          "daysSince": 26
+          "daysSinceUpdate": 26
         }
       ],
-      "isAging": true,
-      "kpis": {
-        "meetingsCount": 0,
-        "newBitesThisMonth": 0,
-        "newBitesPriorMonth": 0,
-        "bitesHaveData": false,
-        "paidCount": 0,
-        "paidValueTotal": 0,
-        "giftedCount": 0,
-        "giftedValueTotal": 0,
-        "unpaidCount": 0,
-        "affiliateCount": 0,
-        "totalLandedValue": 0
+      "dataGaps": {
+        "noValue": 12,
+        "typeNotNarrowed": 0
       },
-      "funnel": {
-        "bites": 24,
-        "meetings": 0,
-        "landed": 0
-      },
-      "funnelMode": "buckets",
-      "trend": [
-        {
-          "label": "Jul",
-          "value": 0
-        },
-        {
-          "label": "Aug",
-          "value": 0
-        },
-        {
-          "label": "Sep",
-          "value": 0
-        },
-        {
-          "label": "Oct",
-          "value": 0
-        },
-        {
-          "label": "Nov",
-          "value": 0
-        },
-        {
-          "label": "Dec",
-          "value": 0
-        }
-      ],
-      "trendHasData": false,
-      "ytd": {
-        "valueLanded": 0,
-        "avgPaidDeal": 0,
-        "unpaidOpps": 0
-      },
-      "stageLabels": {
-        "pending approval": "Pending Approval",
-        "initial outreach": "Initial Outreach",
-        "follow up": "Follow Up",
-        "in communication": "In Communication",
-        "client meeting booked": "Client Meeting Booked",
-        "gifting secured": "Sending Product",
-        "affiliate partners": "Current Affiliate Partner",
-        "client deals": "Client Deals",
-        "deal secured": "Deal Secured",
-        "active partnership": "Active Partnership",
-        "complete": "Campaign Completed",
-        "passed": "Passed"
-      }
+      "unknownStatuses": [],
+      "hasStarted": true
     },
     {
-      "slug": "jordyn",
-      "name": "Jordyn Koveleski Gorman, Eat Play Say",
-      "totalBrands": 49,
-      "activeCount": 31,
-      "statusCounts": {
-        "pending approval": 27,
-        "passed": 23,
-        "paid": 6,
-        "gifted": 3,
-        "in communication": 10,
-        "initial outreach": 17,
-        "follow up": 21,
-        "active partnership": 18,
-        "complete": 224,
-        "affiliate": 9
+      "folderId": "90118233729",
+      "name": "Katie Johnson, STR Law",
+      "monthsActive": 0.8,
+      "lastActivityAt": 1796911876181,
+      "counts": {
+        "outreach": 2,
+        "inConversation": 2,
+        "dealPending": 0,
+        "secured": 0
       },
-      "campaignStartAt": 1768348800000,
-      "monthsActive": 10.8,
-      "lastActivityAt": 1793289392507,
-      "agingBrands": [
-        {
-          "name": "Highlights",
-          "status": "follow up",
-          "daysSince": 113
-        },
-        {
-          "name": "Coterie",
-          "status": "follow up",
-          "daysSince": 113
-        },
-        {
-          "name": "Earth Mama",
-          "status": "follow up",
-          "daysSince": 113
-        },
-        {
-          "name": "Doona",
-          "status": "follow up",
-          "daysSince": 113
-        },
-        {
-          "name": "Mushie",
-          "status": "follow up",
-          "daysSince": 113
-        },
-        {
-          "name": "Baby Bjorn",
-          "status": "follow up",
-          "daysSince": 113
-        },
-        {
-          "name": "TJX (HomeGoods, Homesense, etc.)",
-          "status": "follow up",
-          "daysSince": 112
-        },
-        {
-          "name": "The Container Store",
-          "status": "in communication",
-          "daysSince": 110
-        },
-        {
-          "name": "Harppa",
-          "status": "in communication",
-          "daysSince": 110
-        },
-        {
-          "name": "KitchenAid",
-          "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "Naples Botanical Garden",
-          "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "Brightberry",
-          "status": "in communication",
-          "daysSince": 110
-        },
-        {
-          "name": "Toki play mats",
-          "status": "in communication",
-          "daysSince": 110
-        },
-        {
-          "name": "Oeuf",
-          "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "Bumkins",
-          "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "UpSeat",
-          "status": "in communication",
-          "daysSince": 110
-        },
-        {
-          "name": "Solly Baby",
-          "status": "follow up",
-          "daysSince": 110
-        },
-        {
-          "name": "Old Navy",
-          "status": "follow up",
-          "daysSince": 100
-        },
-        {
-          "name": "FisherPrice",
-          "status": "follow up",
-          "daysSince": 100
-        },
-        {
-          "name": "Cadootz",
-          "status": "in communication",
-          "daysSince": 100
-        },
-        {
-          "name": "Honest / Honest Baby",
-          "status": "follow up",
-          "daysSince": 99
-        },
-        {
-          "name": "Kohls",
-          "status": "follow up",
-          "daysSince": 99
-        },
-        {
-          "name": "Nuby",
-          "status": "in communication",
-          "daysSince": 98
-        },
-        {
-          "name": "Sticker Box",
-          "status": "in communication",
-          "daysSince": 97
-        },
-        {
-          "name": "Lovesac",
-          "status": "follow up",
-          "daysSince": 97
-        },
-        {
-          "name": "Playhouse MD",
-          "status": "in communication",
-          "daysSince": 76
-        },
-        {
-          "name": "Lansinoh",
-          "status": "follow up",
-          "daysSince": 76
-        },
-        {
-          "name": "Melissa & Doug",
-          "status": "follow up",
-          "daysSince": 76
-        },
-        {
-          "name": "Pottery Barn Kids",
-          "status": "follow up",
-          "daysSince": 76
-        },
-        {
-          "name": "Yoto",
-          "status": "follow up",
-          "daysSince": 76
-        },
-        {
-          "name": "Momcozy",
-          "status": "in communication",
-          "daysSince": 41
-        }
-      ],
-      "isAging": true,
-      "kpis": {
-        "meetingsCount": 0,
-        "newBitesThisMonth": 0,
-        "newBitesPriorMonth": 0,
-        "bitesHaveData": true,
-        "paidCount": 6,
-        "paidValueTotal": 32000,
-        "giftedCount": 3,
-        "giftedValueTotal": 0,
-        "unpaidCount": 0,
-        "affiliateCount": 9,
-        "totalLandedValue": 43267
+      "securedTypeCounts": {},
+      "paidValueTotal": 0,
+      "giftedValueTotal": 0,
+      "totalValueSecured": 0,
+      "securedThisMonth": 0,
+      "securedLastMonth": 0,
+      "stalledCount": 0,
+      "securedList": [],
+      "pendingList": [],
+      "stalledList": [],
+      "dataGaps": {
+        "noValue": 0,
+        "typeNotNarrowed": 0
       },
-      "funnel": {
-        "bites": 31,
-        "meetings": 0,
-        "landed": 18
-      },
-      "funnelMode": "buckets",
-      "trend": [
-        {
-          "label": "Jul",
-          "value": 0
-        },
-        {
-          "label": "Aug",
-          "value": 8000
-        },
-        {
-          "label": "Sep",
-          "value": 0
-        },
-        {
-          "label": "Oct",
-          "value": 0
-        },
-        {
-          "label": "Nov",
-          "value": 0
-        },
-        {
-          "label": "Dec",
-          "value": 0
-        }
-      ],
-      "trendHasData": true,
-      "ytd": {
-        "valueLanded": 12000,
-        "avgPaidDeal": 3000,
-        "unpaidOpps": 0
-      },
-      "stageLabels": {
-        "pending approval": "Pending Approval",
-        "initial outreach": "Initial Outreach",
-        "follow up": "Follow Up",
-        "in communication": "In Communication",
-        "client meeting booked": "Client Meeting Booked",
-        "gifting secured": "Sending Product",
-        "affiliate partners": "Current Affiliate Partner",
-        "client deals": "Client Deals",
-        "deal secured": "Deal Secured",
-        "active partnership": "Active Partnership",
-        "complete": "Campaign Completed",
-        "passed": "Passed"
-      }
+      "unknownStatuses": [],
+      "hasStarted": true
     },
     {
-      "slug": "michele",
-      "name": "Michele Williams, HomeCareCoaching",
-      "totalBrands": 11,
-      "activeCount": 3,
-      "statusCounts": {
-        "gifted": 8,
-        "pending approval": 11,
-        "initial outreach": 10,
-        "follow up": 3,
-        "passed": 1
+      "folderId": "90118280682",
+      "name": "Dr. Tara Harding, Simply You Clinic",
+      "monthsActive": 3.5,
+      "lastActivityAt": 1796840100991,
+      "counts": {
+        "outreach": 0,
+        "inConversation": 17,
+        "dealPending": 0,
+        "secured": 3
       },
-      "campaignStartAt": 1783296000000,
-      "monthsActive": 5.2,
-      "lastActivityAt": 1788206547531,
-      "agingBrands": [
+      "securedTypeCounts": {
+        "Gifting": 3
+      },
+      "paidValueTotal": 0,
+      "giftedValueTotal": 0,
+      "totalValueSecured": 0,
+      "securedThisMonth": 0,
+      "securedLastMonth": 0,
+      "stalledCount": 10,
+      "securedList": [
         {
-          "name": "Koalendar",
-          "status": "follow up",
-          "daysSince": 118
+          "name": "Figs - Documentary",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
         },
         {
-          "name": "PairEyewear",
-          "status": "follow up",
-          "daysSince": 118
+          "name": "KissKind Coffee Tumbler",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
         },
         {
-          "name": "HelloFresh",
-          "status": "follow up",
-          "daysSince": 118
+          "name": "Dermaflash ",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": null
         }
       ],
-      "isAging": true,
-      "kpis": {
-        "meetingsCount": 0,
-        "newBitesThisMonth": 0,
-        "newBitesPriorMonth": 0,
-        "bitesHaveData": false,
-        "paidCount": 0,
-        "paidValueTotal": 0,
-        "giftedCount": 8,
-        "giftedValueTotal": 650,
-        "unpaidCount": 0,
-        "affiliateCount": 0,
-        "totalLandedValue": 650
-      },
-      "funnel": {
-        "bites": 3,
-        "meetings": 0,
-        "landed": 8
-      },
-      "funnelMode": "buckets",
-      "trend": [
+      "pendingList": [],
+      "stalledList": [
         {
-          "label": "Jul",
-          "value": 0
+          "name": "Flo Living",
+          "status": "in communication",
+          "daysSinceUpdate": 55
         },
         {
-          "label": "Aug",
-          "value": 0
+          "name": "Mira",
+          "status": "in communication",
+          "daysSinceUpdate": 55
         },
         {
-          "label": "Sep",
-          "value": 0
+          "name": "Comfy Temp",
+          "status": "in communication",
+          "daysSinceUpdate": 47
         },
         {
-          "label": "Oct",
-          "value": 0
+          "name": "FigureLabs.AI",
+          "status": "in communication",
+          "daysSinceUpdate": 44
         },
         {
-          "label": "Nov",
-          "value": 0
+          "name": "TIES",
+          "status": "in communication",
+          "daysSinceUpdate": 42
         },
         {
-          "label": "Dec",
-          "value": 0
+          "name": "HLI",
+          "status": "in communication",
+          "daysSinceUpdate": 37
+        },
+        {
+          "name": "Proov",
+          "status": "in communication",
+          "daysSinceUpdate": 29
+        },
+        {
+          "name": "Diva Cup",
+          "status": "in communication",
+          "daysSinceUpdate": 26
+        },
+        {
+          "name": "CES 2027",
+          "status": "in communication",
+          "daysSinceUpdate": 26
+        },
+        {
+          "name": "Tempdrop (follow up on incoming DM)",
+          "status": "in communication",
+          "daysSinceUpdate": 26
         }
       ],
-      "trendHasData": false,
-      "ytd": {
-        "valueLanded": 0,
-        "avgPaidDeal": 0,
-        "unpaidOpps": 0
+      "dataGaps": {
+        "noValue": 3,
+        "typeNotNarrowed": 0
       },
-      "stageLabels": {
-        "pending approval": "Pending Approval",
-        "initial outreach": "Initial Outreach",
-        "follow up": "Follow Up",
-        "in communication": "In Communication",
-        "client meeting booked": "Client Meeting Booked",
-        "gifting secured": "Sending Product",
-        "affiliate partners": "Current Affiliate Partner",
-        "client deals": "Client Deals",
-        "deal secured": "Deal Secured",
-        "active partnership": "Active Partnership",
-        "complete": "Campaign Completed",
-        "passed": "Passed"
-      }
+      "unknownStatuses": [],
+      "hasStarted": true
     }
-  ]
+  ],
+  "notStarted": [],
+  "unknownStatuses": []
 }
