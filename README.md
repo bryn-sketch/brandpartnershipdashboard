@@ -1,24 +1,21 @@
 # Partnership Performance Dashboard
 
-Per-client dashboard pulled nightly from ClickUp's **UL ROSTER** space, where
-each client folder's **🤝 PARTNER DEVELOPMENT** list holds one task per brand
-being pitched. See `scripts/config.mjs` for the client → ClickUp list mapping.
+Pulls from ClickUp's **UL ROSTER** space every 3 hours. Clients are
+**discovered automatically** — no hand-typed client list. Every folder in
+UL ROSTER is checked for a partnership list (matched by name: "Partnership
+Update", "Partner Update", or "Partner Development", case-insensitive,
+emoji stripped); a folder with no such list (or no activity in the last 14
+days) is skipped. See `scripts/discover.mjs` for the discovery logic and
+`scripts/config.mjs` for the status/type mapping.
 
-Each client's ClickUp statuses are read one of two ways, controlled by
-whether that client has a `statusBuckets` entry in `scripts/config.mjs`:
-
-- **Bucketed** (current default): the client's ClickUp statuses have been
-  renamed to map directly onto dashboard categories — `follow up` / `in
-  communication` → Bites, `meetings` → Meetings, and `gifted` / `affiliate`
-  / `unpaid` / `paid` → Landed. Any other status (`pending approval`,
-  `initial outreach`, `complete`, `passed`, or any other leftover status)
-  is excluded from the dashboard entirely — no forward movement, or
-  already closed out.
-- **Legacy** (fallback for a client without `statusBuckets`): stage order
-  + the Partnership Type custom field, per the original pipeline
-  (`pending approval → initial outreach → follow up → in communication →
-  client meeting booked → gifting secured/affiliate partners → deal
-  secured → active partnership → complete`).
+Answers two questions per client: what are we actually getting them (value
+secured, deal types), and what's close to closing (deals pending, pipeline
+in conversation). A brand's ClickUp status is normalized and grouped via
+`STATUS_GROUPS` in `scripts/config.mjs`, which covers the current
+Partnerships Template plus every older naming variant still in use across
+client lists. Any status it doesn't recognize is excluded from every count
+and reported in `data.json`'s `unknownStatuses` (and the build log) so it
+can be added.
 
 ## One-time setup
 
@@ -34,9 +31,10 @@ whether that client has a `statusBuckets` entry in `scripts/config.mjs`:
 3. **Run the workflow once manually** (Actions → Update partnership
    dashboard → Run workflow) to do the first data pull and deploy.
 
-After that it refreshes itself nightly at 09:00 UTC (`.github/workflows/update-dashboard.yml`),
-pulling fresh data from ClickUp, rebuilding `docs/data.json`, committing it,
-and redeploying the Pages site.
+After that it refreshes itself every 3 hours
+(`.github/workflows/update-dashboard.yml`), pulling fresh data from
+ClickUp, rebuilding `docs/data.json`, committing it, and redeploying the
+Pages site.
 
 ## Local development
 
@@ -45,21 +43,25 @@ CLICKUP_API_TOKEN=pk_your_token node scripts/build-data.mjs
 python3 -m http.server -d docs 8080   # then open localhost:8080
 ```
 
-## Adding another client
+## Excluding a folder, or overriding its campaign start date
 
-Add a `{ slug, name, folderId, listId }` entry to `CLIENTS` in
-`scripts/config.mjs`, pointing at that folder's "🤝 PARTNER DEVELOPMENT" list
-ID. If that list's statuses have already been renamed to match the bucketed
-scheme (see above), add a `statusBuckets` entry too, copying the shape used
-for the existing clients — otherwise it falls back to the legacy logic.
+Both are keyed by **folder ID**, never by name (names change). In
+`scripts/config.mjs`:
+
+- `EXCLUDE_FOLDER_IDS`: folder IDs to leave off the dashboard entirely
+  (internal/test folders).
+- `FOLDER_OVERRIDES`: `{ "<folderId>": { campaignStart: <ms-epoch> } }` —
+  used only when ClickUp's Client Onboarding Date field isn't set on any
+  task in that folder's list and the oldest task's created date isn't a
+  good stand-in.
 
 ## Known data gaps
 
-- **Conversation Start Date** and **Deal Closed Date** drive "new bites by
-  month" and the paid-value-by-month trend chart. Where these aren't filled
-  in on a brand's task, that brand simply won't show up in those specific
-  views (the dashboard says so explicitly rather than faking data) — the
-  Bites/Meetings/Landed pipeline counts don't depend on them at all.
 - **Paid Value** / **Gifted Value** dollar totals only reflect what's
-  actually filled in on each task — a brand with no dollar amount logged
-  still counts toward its bucket, just contributes $0.
+  actually filled in on each secured deal — a deal with no dollar amount
+  logged still counts toward "Deals secured", just contributes $0, and
+  shows up under that client's "Gaps" column (and in the clicked-in detail
+  as a data gap).
+- A secured deal with more than one Partnership Type label selected is
+  counted under each type in the breakdown, and flagged as a gap
+  ("type not narrowed") — the data should be narrowed to one label.

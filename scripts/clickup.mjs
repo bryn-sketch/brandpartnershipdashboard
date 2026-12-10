@@ -1,14 +1,34 @@
 import { CLICKUP_API } from "./config.mjs";
 
-async function clickupGet(path, token) {
+async function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function clickupGet(path, token, { retried = false } = {}) {
   const res = await fetch(`${CLICKUP_API}${path}`, {
     headers: { Authorization: token },
   });
+  if (res.status === 429 && !retried) {
+    await sleep(5000);
+    return clickupGet(path, token, { retried: true });
+  }
   if (!res.ok) {
     const body = await res.text().catch(() => "");
     throw new Error(`ClickUp API ${res.status} on ${path}: ${body}`);
   }
   return res.json();
+}
+
+// Every folder in a space (not archived).
+export async function getFolders(spaceId, token) {
+  const data = await clickupGet(`/space/${spaceId}/folder?archived=false`, token);
+  return data.folders || [];
+}
+
+// Every list in a folder (not archived).
+export async function getLists(folderId, token) {
+  const data = await clickupGet(`/folder/${folderId}/list?archived=false`, token);
+  return data.lists || [];
 }
 
 // Fetches every task in a list, including closed ones, with custom fields

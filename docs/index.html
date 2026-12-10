@@ -20,11 +20,12 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--shell);line-height:1.5;padding:22px}
-  .wrap{max-width:1160px;margin:0 auto}
+  .wrap{max-width:1200px;margin:0 auto}
   .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
   .topbar h1{font-family:'Bodoni Moda',serif;font-weight:700;font-size:22px}
   .pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 12px;border-radius:20px;background:var(--sky);color:var(--sky-text)}
   .pill.stale{background:var(--peach);color:var(--peach-text)}
+  .interval-note{font-size:12px;color:var(--muted)}
   .btn{border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:9px 14px;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}
   .btn:hover{background:var(--shell)}
 
@@ -39,7 +40,7 @@
   .seal{position:absolute;right:34px;top:50%;transform:translateY(-50%);width:92px;height:92px;border-radius:50%;border:1.5px solid var(--accent-line);display:flex;align-items:center;justify-content:center;font-family:'Bodoni Moda',serif;font-size:11px;letter-spacing:.16em;color:#6f7b6c;text-align:center}
   @media(max-width:640px){.seal{display:none}}
 
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
   @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:480px){.stats{grid-template-columns:1fr}}
   .stat{border:1px solid var(--line);border-radius:11px;padding:14px 16px;background:var(--shell)}
@@ -47,6 +48,8 @@
   .stat .num{font-family:'Bodoni Moda',serif;font-size:30px;font-weight:600;line-height:1}
   .stat .lbl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:8px}
   .stat .sub2{font-size:11.5px;color:var(--muted);margin-top:3px}
+  .chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}
+  .chip{font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
 
   table{width:100%;border-collapse:collapse;font-size:13px}
   thead th{text-align:left;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 10px 10px;white-space:nowrap}
@@ -54,16 +57,34 @@
   thead th.r,tbody td.r{text-align:right}
   thead th.c,tbody td.c{text-align:center}
   tbody td{padding:12px 10px;border-bottom:1px solid #f1f1f2;vertical-align:middle;white-space:nowrap}
+  tbody tr.client-row{cursor:pointer}
+  tbody tr.client-row:hover{background:var(--shell)}
   tbody tr:last-child td{border-bottom:none}
   .acct{font-weight:600}
+  .acct .caret{display:inline-block;margin-right:6px;color:var(--muted);transition:transform .15s}
+  tr.expanded .caret{transform:rotate(90deg)}
   .num-c{font-weight:700;font-variant-numeric:tabular-nums}
   .n-lilac{color:var(--lilac-text)} .n-sky{color:var(--sky-text)} .n-pink{color:var(--pink-text)}
   .n-peach{color:var(--peach-text)} .n-mint{color:var(--mint-text)} .n-green{color:var(--green-text)}
   .flag{color:var(--peach-text);font-weight:600}
   .ok{color:var(--muted)}
+  .gap-flag{color:var(--peach-text);font-size:11px;font-weight:600}
   .table-wrap{overflow-x:auto}
 
+  .detail-row td{background:var(--shell);white-space:normal;padding:18px 20px}
+  .detail-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:900px){.detail-cols{grid-template-columns:1fr}}
+  .detail-col h4{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .detail-item{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin-bottom:7px;font-size:12.5px}
+  .detail-item .di-name{font-weight:600}
+  .detail-item .di-meta{color:var(--muted);font-size:11.5px;margin-top:2px}
+  .detail-empty{font-size:12px;color:var(--muted);font-style:italic}
+
+  .not-started{font-size:12.5px;color:var(--muted);margin-top:4px}
+  .not-started b{color:var(--ink);font-weight:600}
+
   footer{text-align:center;font-size:12px;color:var(--muted);margin-top:24px}
+  .unknown-note{font-size:11.5px;color:var(--peach-text);margin-top:10px}
 </style>
 </head>
 <body>
@@ -72,57 +93,57 @@
   <div class="topbar">
     <h1>UPLVL Partnership Dashboard</h1>
     <div style="display:flex;align-items:center;gap:10px">
+      <span class="interval-note">Updates every 3 hours</span>
       <span class="pill" id="status-pill">Loading…</span>
-      <button class="btn" id="refresh-btn">Refresh data</button>
+      <button class="btn" id="refresh-btn">Reload</button>
     </div>
   </div>
 
   <div class="banner">
     <h1>PARTNERSHIP<br>DASHBOARD</h1>
-    <p>A pulse on every partnership account — meetings, new conversations, and the paid, gifted, and unpaid opportunities each client is landing.</p>
+    <p>What we're actually getting clients, and what's close to closing — per client, pulled straight from ClickUp.</p>
     <div class="seal">EST.<br>UPLVL</div>
   </div>
 
   <div class="card">
     <div class="eyebrow">All Clients <span class="tag-pill" id="client-count-pill"></span></div>
-    <div class="sub">Totals across every tracked client.</div>
+    <div class="sub">Totals across every active partnership client.</div>
     <div class="stats" id="summary-stats"></div>
   </div>
 
   <div class="card">
     <div class="eyebrow">Per Client</div>
-    <div class="sub">Current pipeline mix and last activity for every client — the quick scan for anything going quiet.</div>
+    <div class="sub">Sorted by value secured, highest first. Click a row for secured / pending / stalled detail.</div>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
             <th>Client</th>
-            <th class="c"><span class="underline" style="background:var(--lilac-text)"></span>Bites</th>
-            <th class="c"><span class="underline" style="background:var(--sky-text)"></span>Meetings</th>
-            <th class="c"><span class="underline" style="background:var(--pink-text)"></span>Paid</th>
-            <th class="c"><span class="underline" style="background:var(--peach-text)"></span>Gifted</th>
-            <th class="c"><span class="underline" style="background:var(--sky-text)"></span>Affiliate</th>
-            <th class="c"><span class="underline" style="background:var(--mint-text)"></span>Unpaid</th>
-            <th class="c"><span class="underline" style="background:var(--green-text)"></span>Landed</th>
-            <th class="r"><span class="underline" style="background:var(--ink);margin-left:auto"></span>Total landed value</th>
-            <th class="r">Campaign</th>
+            <th class="r">Months active</th>
+            <th class="c"><span class="underline" style="background:var(--lilac-text)"></span>Outreach</th>
+            <th class="c"><span class="underline" style="background:var(--sky-text)"></span>In conversation</th>
+            <th class="c"><span class="underline" style="background:var(--peach-text)"></span>Deal pending</th>
+            <th class="c"><span class="underline" style="background:var(--green-text)"></span>Secured</th>
+            <th class="r">Paid $</th>
+            <th class="r">Gifted $</th>
+            <th class="r">Total $</th>
             <th class="r">Last activity</th>
+            <th class="r">Gaps</th>
           </tr>
         </thead>
         <tbody id="roster-body"></tbody>
       </table>
     </div>
+    <div id="not-started-line" class="not-started"></div>
+    <div id="unknown-note" class="unknown-note"></div>
   </div>
 
-  <footer>Data pulled nightly from ClickUp · UL ROSTER space</footer>
+  <footer>Data pulled from ClickUp · UL ROSTER space</footer>
 </div>
 
 <script>
 const money = (n) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(n || 0);
-const daysAgo = (ms) => {
-  if (!ms) return null;
-  return Math.floor((Date.now() - ms) / 86400000);
-};
+const daysAgo = (ms) => ms ? Math.floor((Date.now() - ms) / 86400000) : null;
 const fmtAgo = (ms) => {
   const d = daysAgo(ms);
   if (d === null) return '—';
@@ -130,69 +151,116 @@ const fmtAgo = (ms) => {
   if (d === 1) return '1 day ago';
   return `${d} days ago`;
 };
-const fmtCampaign = (startMs, months) => {
-  if (!startMs) return '<span class="ok">—</span>';
-  const date = new Date(startMs).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
-  return `${date}<div class="sub2" style="margin-top:2px">${months} mo active</div>`;
-};
+const fmtDate = (ms) => ms ? new Date(ms).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }) : '—';
+const typeChips = (counts) => Object.entries(counts || {}).map(([type, n]) => `<span class="chip">${n} ${type.toLowerCase()}</span>`).join('');
 
-function renderSummary(clients) {
-  document.getElementById('client-count-pill').textContent = `${clients.length} client${clients.length === 1 ? '' : 's'}`;
+function renderSummary(d) {
+  const t = d.allClientTotals;
+  document.getElementById('client-count-pill').textContent = `${d.clients.length} client${d.clients.length === 1 ? '' : 's'}`;
 
-  const sum = (fn) => clients.reduce((s, c) => s + fn(c), 0);
-  const bites = sum(c => c.funnel.bites);
-  const meetings = sum(c => c.kpis.meetingsCount);
-  const paidCount = sum(c => c.kpis.paidCount);
-  const paidValue = sum(c => c.kpis.paidValueTotal);
-  const giftedCount = sum(c => c.kpis.giftedCount);
-  const giftedValue = sum(c => c.kpis.giftedValueTotal);
-  const affiliateCount = sum(c => c.kpis.affiliateCount);
-  const unpaidCount = sum(c => c.kpis.unpaidCount);
-  const landed = sum(c => c.funnel.landed);
-  const totalLandedValue = sum(c => c.kpis.totalLandedValue);
+  const momDelta = t.securedThisMonth - t.securedLastMonth;
+  const momNote = `${momDelta >= 0 ? '▲' : '▼'} ${Math.abs(momDelta)} vs last month (${t.securedLastMonth})`;
 
   const tiles = [
-    { color: 'var(--lilac-text)', num: bites, lbl: 'Bites', sub: 'Follow up / in communication' },
-    { color: 'var(--sky-text)', num: meetings, lbl: 'Meetings', sub: 'Currently booked' },
-    { color: 'var(--pink-text)', num: paidCount, lbl: 'Paid deals', sub: money(paidValue) },
-    { color: 'var(--peach-text)', num: giftedCount, lbl: 'Gifted', sub: money(giftedValue) },
-    { color: 'var(--sky-text)', num: affiliateCount, lbl: 'Affiliate', sub: 'Active affiliates' },
-    { color: 'var(--mint-text)', num: unpaidCount, lbl: 'Unpaid', sub: 'Events / speaking' },
-    { color: 'var(--green-text)', num: landed, lbl: 'Landed', sub: 'Paid + gifted + affiliate + unpaid' },
-    { color: 'var(--ink)', num: money(totalLandedValue), lbl: 'Value landed', sub: 'Paid + gifted + affiliate, all clients' },
+    { color: 'var(--ink)', num: money(t.valueSecured), lbl: 'Value secured', sub: 'Paid + gifted, every secured deal' },
+    { color: 'var(--green-text)', num: t.securedCount, lbl: 'Deals secured', sub: '', chips: t.securedTypeCounts },
+    { color: 'var(--peach-text)', num: t.dealPending, lbl: 'Deals pending', sub: 'Closest to closing' },
+    { color: 'var(--sky-text)', num: t.inConversation, lbl: 'In conversation', sub: 'Pipeline actually moving' },
+    { color: 'var(--mint-text)', num: t.securedThisMonth, lbl: 'Secured this month', sub: momNote },
+    { color: 'var(--peach-text)', num: t.needsAttention, lbl: 'Needs attention', sub: 'No update in 21+ days' },
   ];
 
-  document.getElementById('summary-stats').innerHTML = tiles.map(t => `
+  document.getElementById('summary-stats').innerHTML = tiles.map(tile => `
     <div class="stat">
-      <div class="bar" style="background:${t.color}"></div>
-      <div class="num" style="color:${t.color}">${t.num}</div>
-      <div class="lbl">${t.lbl}</div>
-      <div class="sub2">${t.sub}</div>
+      <div class="bar" style="background:${tile.color}"></div>
+      <div class="num" style="color:${tile.color}">${tile.num}</div>
+      <div class="lbl">${tile.lbl}</div>
+      <div class="sub2">${tile.sub}</div>
+      ${tile.chips ? `<div class="chips">${typeChips(tile.chips)}</div>` : ''}
     </div>
   `).join('');
 }
 
-function renderRoster(clients) {
+function renderDetail(c) {
+  const list = (items, render, emptyText) => items.length
+    ? items.map(render).join('')
+    : `<div class="detail-empty">${emptyText}</div>`;
+
+  const secured = list(c.securedList, (s) => `
+    <div class="detail-item">
+      <div class="di-name">${s.name}</div>
+      <div class="di-meta">${s.types.join(', ') || 'type not set'} · ${money(s.paidValue)} paid / ${money(s.giftedValue)} gifted · secured ${fmtDate(s.securedAt)}</div>
+    </div>
+  `, 'Nothing secured yet.');
+
+  const pending = list(c.pendingList, (p) => `
+    <div class="detail-item">
+      <div class="di-name">${p.name}</div>
+      <div class="di-meta">${p.types.join(', ') || 'type not set'} · ${p.daysSinceUpdate === null ? 'no update logged' : p.daysSinceUpdate + ' days since update'}</div>
+    </div>
+  `, 'No deals pending.');
+
+  const stalled = list(c.stalledList, (s) => `
+    <div class="detail-item">
+      <div class="di-name">${s.name}</div>
+      <div class="di-meta">${s.status} · ${s.daysSinceUpdate} days since update</div>
+    </div>
+  `, 'Nothing stalled — everything active has moved in the last 3 weeks.');
+
+  return `
+    <div class="detail-cols">
+      <div class="detail-col"><h4>Secured</h4>${secured}</div>
+      <div class="detail-col"><h4>Deal pending</h4>${pending}</div>
+      <div class="detail-col"><h4>Stalled</h4>${stalled}</div>
+    </div>
+  `;
+}
+
+function renderRoster(d) {
   const body = document.getElementById('roster-body');
   const cell = (n, cls) => `<span class="num-c ${cls}">${n}</span>`;
-  body.innerHTML = clients.map(c => {
-    const k = c.kpis;
+
+  body.innerHTML = d.clients.map((c, i) => {
+    const gaps = [];
+    if (c.dataGaps.noValue) gaps.push(`${c.dataGaps.noValue} no value`);
+    if (c.dataGaps.typeNotNarrowed) gaps.push(`${c.dataGaps.typeNotNarrowed} type not narrowed`);
+    const rowId = `detail-${i}`;
     return `
-    <tr>
-      <td class="acct">${c.name}</td>
-      <td class="c">${cell(c.funnel.bites, 'n-lilac')}</td>
-      <td class="c">${cell(k.meetingsCount, 'n-sky')}</td>
-      <td class="c">${cell(k.paidCount, 'n-pink')}</td>
-      <td class="c">${cell(k.giftedCount, 'n-peach')}</td>
-      <td class="c">${cell(k.affiliateCount, 'n-sky')}</td>
-      <td class="c">${cell(k.unpaidCount, 'n-mint')}</td>
-      <td class="c">${cell(c.funnel.landed, 'n-green')}</td>
-      <td class="r num-c">${money(k.totalLandedValue)}</td>
-      <td class="r">${fmtCampaign(c.campaignStartAt, c.monthsActive)}</td>
-      <td class="r ${c.isAging ? 'flag' : 'ok'}">${fmtAgo(c.lastActivityAt)}${c.isAging ? ` ⚑ ${c.agingBrands.length} stale` : ''}</td>
+    <tr class="client-row" data-target="${rowId}">
+      <td class="acct"><span class="caret">▸</span>${c.name}</td>
+      <td class="r">${c.monthsActive === null ? '—' : c.monthsActive + ' mo'}</td>
+      <td class="c">${cell(c.counts.outreach, 'n-lilac')}</td>
+      <td class="c">${cell(c.counts.inConversation, 'n-sky')}</td>
+      <td class="c">${cell(c.counts.dealPending, 'n-peach')}</td>
+      <td class="c">${cell(c.counts.secured, 'n-green')}${c.counts.secured ? `<div class="chips" style="justify-content:center">${typeChips(c.securedTypeCounts)}</div>` : ''}</td>
+      <td class="r">${money(c.paidValueTotal)}</td>
+      <td class="r">${money(c.giftedValueTotal)}</td>
+      <td class="r num-c">${money(c.totalValueSecured)}</td>
+      <td class="r ${c.stalledCount ? 'flag' : 'ok'}">${fmtAgo(c.lastActivityAt)}${c.stalledCount ? ` ⚑ ${c.stalledCount} stalled` : ''}</td>
+      <td class="r">${gaps.length ? `<span class="gap-flag">${gaps.join(', ')}</span>` : '<span class="ok">—</span>'}</td>
     </tr>
+    <tr class="detail-row" id="${rowId}" style="display:none"><td colspan="11">${renderDetail(c)}</td></tr>
   `;
   }).join('');
+
+  body.querySelectorAll('tr.client-row').forEach((row) => {
+    row.addEventListener('click', () => {
+      const detail = document.getElementById(row.dataset.target);
+      const open = detail.style.display !== 'none';
+      detail.style.display = open ? 'none' : '';
+      row.classList.toggle('expanded', !open);
+    });
+  });
+
+  const notStartedEl = document.getElementById('not-started-line');
+  notStartedEl.innerHTML = d.notStarted.length
+    ? `No outreach yet: ${d.notStarted.map(c => `<b>${c.name}</b>`).join(', ')}`
+    : '';
+
+  const unknownEl = document.getElementById('unknown-note');
+  unknownEl.textContent = d.unknownStatuses.length
+    ? `⚑ Unrecognized ClickUp statuses (not counted anywhere): ${d.unknownStatuses.join(', ')}`
+    : '';
 }
 
 async function load() {
@@ -201,10 +269,10 @@ async function load() {
   try {
     const res = await fetch(`./data.json?_=${Date.now()}`);
     const data = await res.json();
-    renderSummary(data.clients);
-    renderRoster(data.clients);
+    renderSummary(data);
+    renderRoster(data);
     const generated = new Date(data.generatedAt);
-    const stale = (Date.now() - generated.getTime()) > 1000 * 60 * 60 * 30;
+    const stale = (Date.now() - generated.getTime()) > 1000 * 60 * 60 * 6;
     pill.textContent = `Data as of ${generated.toLocaleString()}`;
     pill.classList.toggle('stale', stale);
   } catch (e) {
