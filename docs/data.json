@@ -1,21 +1,97 @@
 {
-  "generatedAt": "2026-12-10T15:24:52.573Z",
+  "generatedAt": "2026-12-11T07:31:18.193Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
-      "inConversation": 28,
-      "dealPending": 0,
+      "inConversation": 34,
+      "dealPending": 1,
       "secured": 1,
       "total": 250
     },
     "allTime": {
-      "inConversation": 44,
-      "dealPending": 0,
-      "secured": 17,
-      "total": 370
+      "inConversation": 34,
+      "dealPending": 1,
+      "secured": 4,
+      "total": 1780.99
     }
   },
   "clients": [
+    {
+      "folderId": "90118280682",
+      "name": "Dr. Tara Harding, Simply You Clinic",
+      "monthsActive": 3.6,
+      "lastActivityAt": 1796941508416,
+      "last28d": {
+        "inConversation": 12,
+        "dealPending": 1,
+        "secured": 0,
+        "total": 0
+      },
+      "allTime": {
+        "inConversation": 12,
+        "dealPending": 1,
+        "secured": 3,
+        "total": 1530.99
+      },
+      "counts": {
+        "outreach": 0,
+        "inConversation": 12,
+        "dealPending": 1,
+        "secured": 3
+      },
+      "securedTypeCounts": {
+        "Gifting": 3
+      },
+      "paidValueTotal": 0,
+      "giftedValueTotal": 1530.99,
+      "totalValueSecured": 1530.99,
+      "stalledCount": 0,
+      "securedList": [
+        {
+          "name": "Figs - Documentary",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 1320,
+          "securedAt": null
+        },
+        {
+          "name": "KissKind Coffee Tumbler",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 35.99,
+          "securedAt": null
+        },
+        {
+          "name": "Dermaflash ",
+          "types": [
+            "Gifting"
+          ],
+          "paidValue": 0,
+          "giftedValue": 175,
+          "securedAt": null
+        }
+      ],
+      "pendingList": [
+        {
+          "name": "Femasys",
+          "types": [
+            "Brand partnership"
+          ],
+          "daysSinceUpdate": 0
+        }
+      ],
+      "stalledList": [],
+      "dataGaps": {
+        "noValue": 0,
+        "typeNotNarrowed": 0
+      },
+      "unknownStatuses": [],
+      "hasStarted": true
+    },
     {
       "folderId": "90119422900",
       "name": "Dr. Sam Vaive, Sound Birthing",
@@ -67,248 +143,25 @@
       "hasStarted": true
     },
     {
-      "folderId": "90117930542",
-      "name": "Dr. Sirisha Vadali, Vadali MD",
-      "monthsActive": 7.2,
-      "lastActivityAt": 1796912184484,
-      "last28d": {
-        "inConversation": 16,
-        "dealPending": 0,
-        "secured": 0,
-        "total": 0
-      },
-      "allTime": {
-        "inConversation": 25,
-        "dealPending": 0,
-        "secured": 13,
-        "total": 120
-      },
-      "counts": {
-        "outreach": 1,
-        "inConversation": 25,
-        "dealPending": 0,
-        "secured": 13
-      },
-      "securedTypeCounts": {
-        "Speaking": 2,
-        "Gifting": 1,
-        "Affiliate": 1
-      },
-      "paidValueTotal": 0,
-      "giftedValueTotal": 120,
-      "totalValueSecured": 120,
-      "stalledCount": 16,
-      "securedList": [
-        {
-          "name": "Day/Dream Gifting Opportunity",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": 1789722000000
-        },
-        {
-          "name": "Miami Art Week | Dr. Sirisha Vadali - Guest Invitation",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Circle of Red Kickoff Event - Phoenix",
-          "types": [
-            "Speaking"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Women's Midlife Health Summit",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Ciele Cosmetics Lipstick Roulette NYFW activation",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "RPZL NYFW Takeover at Rockefeller Center",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Live Tinted Event",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "SU Magazine",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "HOUSE OF NOVA - NYFW Runway Show",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Dr. Jila Senemar",
-          "types": [],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Slip (silk pillowcases)",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 120,
-          "securedAt": null
-        },
-        {
-          "name": "UCLA Class Guest Speaker",
-          "types": [
-            "Speaking"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Zoefull",
-          "types": [
-            "Affiliate"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        }
-      ],
-      "pendingList": [],
-      "stalledList": [
-        {
-          "name": "Modern Day Wife",
-          "status": "meeting booked",
-          "daysSinceUpdate": 108
-        },
-        {
-          "name": "Thrive Well https://www.thrivewellexperiences.com/",
-          "status": "in communication",
-          "daysSinceUpdate": 85
-        },
-        {
-          "name": "Deecode Media House / EyvaX Potential Paid Partnership",
-          "status": "in communication",
-          "daysSinceUpdate": 75
-        },
-        {
-          "name": "KLY Event - Art Basel",
-          "status": "in communication",
-          "daysSinceUpdate": 48
-        },
-        {
-          "name": "HERS Conference",
-          "status": "in communication",
-          "daysSinceUpdate": 48
-        },
-        {
-          "name": "Global Longevity Association",
-          "status": "in communication",
-          "daysSinceUpdate": 47
-        },
-        {
-          "name": "Human Longevity (HLI)",
-          "status": "in communication",
-          "daysSinceUpdate": 37
-        },
-        {
-          "name": "Alloy Women's Health",
-          "status": "in communication",
-          "daysSinceUpdate": 37
-        },
-        {
-          "name": "Longevity Docs",
-          "status": "in communication",
-          "daysSinceUpdate": 28
-        },
-        {
-          "name": "A4M Women's Health Summit",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "A4M Longevity SpringFest",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "SF HealthTech Summit",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "Younger 2027",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "A4M Longevity Fest",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "Longevity Global Summit",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "CES 2027",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        }
-      ],
-      "dataGaps": {
-        "noValue": 12,
-        "typeNotNarrowed": 0
-      },
-      "unknownStatuses": [],
-      "hasStarted": true
-    },
-    {
       "folderId": "90118233729",
       "name": "Katie Johnson, STR Law",
       "monthsActive": 0.8,
-      "lastActivityAt": 1796911876181,
+      "lastActivityAt": 1796932366307,
       "last28d": {
-        "inConversation": 2,
+        "inConversation": 3,
         "dealPending": 0,
         "secured": 0,
         "total": 0
       },
       "allTime": {
-        "inConversation": 2,
+        "inConversation": 3,
         "dealPending": 0,
         "secured": 0,
         "total": 0
       },
       "counts": {
-        "outreach": 2,
-        "inConversation": 2,
+        "outreach": 7,
+        "inConversation": 3,
         "dealPending": 0,
         "secured": 0
       },
@@ -328,119 +181,38 @@
       "hasStarted": true
     },
     {
-      "folderId": "90118280682",
-      "name": "Dr. Tara Harding, Simply You Clinic",
-      "monthsActive": 3.5,
-      "lastActivityAt": 1796840100991,
+      "folderId": "90117930542",
+      "name": "Dr. Sirisha Vadali, Vadali MD",
+      "monthsActive": 7.3,
+      "lastActivityAt": 1796944143419,
       "last28d": {
-        "inConversation": 10,
+        "inConversation": 19,
         "dealPending": 0,
         "secured": 0,
         "total": 0
       },
       "allTime": {
-        "inConversation": 17,
+        "inConversation": 19,
         "dealPending": 0,
-        "secured": 3,
+        "secured": 0,
         "total": 0
       },
       "counts": {
         "outreach": 0,
-        "inConversation": 17,
+        "inConversation": 19,
         "dealPending": 0,
-        "secured": 3
+        "secured": 0
       },
-      "securedTypeCounts": {
-        "Gifting": 3
-      },
+      "securedTypeCounts": {},
       "paidValueTotal": 0,
       "giftedValueTotal": 0,
       "totalValueSecured": 0,
-      "stalledCount": 10,
-      "securedList": [
-        {
-          "name": "Figs - Documentary",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "KissKind Coffee Tumbler",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        },
-        {
-          "name": "Dermaflash ",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": null
-        }
-      ],
+      "stalledCount": 0,
+      "securedList": [],
       "pendingList": [],
-      "stalledList": [
-        {
-          "name": "Flo Living",
-          "status": "in communication",
-          "daysSinceUpdate": 55
-        },
-        {
-          "name": "Mira",
-          "status": "in communication",
-          "daysSinceUpdate": 55
-        },
-        {
-          "name": "Comfy Temp",
-          "status": "in communication",
-          "daysSinceUpdate": 47
-        },
-        {
-          "name": "FigureLabs.AI",
-          "status": "in communication",
-          "daysSinceUpdate": 44
-        },
-        {
-          "name": "TIES",
-          "status": "in communication",
-          "daysSinceUpdate": 42
-        },
-        {
-          "name": "HLI",
-          "status": "in communication",
-          "daysSinceUpdate": 37
-        },
-        {
-          "name": "Proov",
-          "status": "in communication",
-          "daysSinceUpdate": 29
-        },
-        {
-          "name": "Diva Cup",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "CES 2027",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        },
-        {
-          "name": "Tempdrop (follow up on incoming DM)",
-          "status": "in communication",
-          "daysSinceUpdate": 26
-        }
-      ],
+      "stalledList": [],
       "dataGaps": {
-        "noValue": 3,
+        "noValue": 0,
         "typeNotNarrowed": 0
       },
       "unknownStatuses": [],
