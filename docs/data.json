@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:52:59.957Z",
+  "generatedAt": "2026-12-13T07:25:31.698Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -81,7 +81,7 @@
           "types": [
             "Brand partnership"
           ],
-          "daysSinceUpdate": 1
+          "daysSinceUpdate": 2
         }
       ],
       "stalledList": [],
@@ -95,7 +95,7 @@
     {
       "folderId": "90119422900",
       "name": "Dr. Sam Vaive, Sound Birthing",
-      "monthsActive": 1.1,
+      "monthsActive": 1.2,
       "lastActivityAt": 1797009096568,
       "last28d": {
         "inConversation": 1,
