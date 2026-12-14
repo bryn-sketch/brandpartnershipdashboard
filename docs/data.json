@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:25:31.698Z",
+  "generatedAt": "2026-12-14T00:41:16.482Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -81,7 +81,7 @@
           "types": [
             "Brand partnership"
           ],
-          "daysSinceUpdate": 2
+          "daysSinceUpdate": 3
         }
       ],
       "stalledList": [],
@@ -146,7 +146,7 @@
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.3,
-      "lastActivityAt": 1797013147340,
+      "lastActivityAt": 1797184480213,
       "last28d": {
         "inConversation": 19,
         "dealPending": 0,
@@ -311,7 +311,7 @@
           "types": [
             "Affiliate"
           ],
-          "daysSinceUpdate": 1
+          "daysSinceUpdate": 2
         }
       ],
       "stalledList": [],
