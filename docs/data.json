@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T18:48:39.422Z",
+  "generatedAt": "2026-12-15T15:19:42.992Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
-      "inConversation": 33,
+      "inConversation": 34,
       "dealPending": 2,
       "secured": 11,
       "total": 370
     },
     "allTime": {
-      "inConversation": 33,
+      "inConversation": 34,
       "dealPending": 2,
       "secured": 14,
       "total": 1900.99
@@ -20,22 +20,22 @@
       "folderId": "90118280682",
       "name": "Dr. Tara Harding, Simply You Clinic",
       "monthsActive": 3.7,
-      "lastActivityAt": 1796941508416,
+      "lastActivityAt": 1797288827334,
       "last28d": {
-        "inConversation": 11,
+        "inConversation": 12,
         "dealPending": 1,
         "secured": 0,
         "total": 0
       },
       "allTime": {
-        "inConversation": 11,
+        "inConversation": 12,
         "dealPending": 1,
         "secured": 3,
         "total": 1530.99
       },
       "counts": {
         "outreach": 0,
-        "inConversation": 11,
+        "inConversation": 12,
         "dealPending": 1,
         "secured": 3
       },
@@ -81,7 +81,7 @@
           "types": [
             "Brand partnership"
           ],
-          "daysSinceUpdate": 3
+          "daysSinceUpdate": 0
         }
       ],
       "stalledList": [],
@@ -146,7 +146,7 @@
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.4,
-      "lastActivityAt": 1797184480213,
+      "lastActivityAt": 1797289007332,
       "last28d": {
         "inConversation": 19,
         "dealPending": 0,
@@ -279,7 +279,7 @@
     {
       "folderId": "90118233729",
       "name": "Katie Johnson, STR Law",
-      "monthsActive": 0.9,
+      "monthsActive": 1,
       "lastActivityAt": 1797009139193,
       "last28d": {
         "inConversation": 2,
