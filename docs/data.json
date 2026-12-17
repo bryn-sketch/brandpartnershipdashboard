@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:26:19.474Z",
+  "generatedAt": "2026-12-17T17:47:48.879Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -311,7 +311,7 @@
           "types": [
             "Affiliate"
           ],
-          "daysSinceUpdate": 1
+          "daysSinceUpdate": 2
         }
       ],
       "stalledList": [],
