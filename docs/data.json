@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T17:47:48.879Z",
+  "generatedAt": "2026-12-17T21:54:30.018Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
-      "inConversation": 36,
-      "dealPending": 2,
-      "secured": 11,
+      "inConversation": 37,
+      "dealPending": 3,
+      "secured": 12,
       "total": 370
     },
     "allTime": {
-      "inConversation": 36,
-      "dealPending": 2,
-      "secured": 14,
+      "inConversation": 37,
+      "dealPending": 3,
+      "secured": 15,
       "total": 1900.99
     }
   },
@@ -20,26 +20,27 @@
       "folderId": "90118280682",
       "name": "Dr. Tara Harding, Simply You Clinic",
       "monthsActive": 3.8,
-      "lastActivityAt": 1797457983819,
+      "lastActivityAt": 1797542995913,
       "last28d": {
-        "inConversation": 12,
-        "dealPending": 1,
-        "secured": 0,
+        "inConversation": 11,
+        "dealPending": 2,
+        "secured": 1,
         "total": 0
       },
       "allTime": {
-        "inConversation": 12,
-        "dealPending": 1,
-        "secured": 3,
+        "inConversation": 11,
+        "dealPending": 2,
+        "secured": 4,
         "total": 1530.99
       },
       "counts": {
         "outreach": 0,
-        "inConversation": 12,
-        "dealPending": 1,
-        "secured": 3
+        "inConversation": 11,
+        "dealPending": 2,
+        "secured": 4
       },
       "securedTypeCounts": {
+        "Brand partnership": 1,
         "Gifting": 3
       },
       "paidValueTotal": 0,
@@ -47,6 +48,15 @@
       "totalValueSecured": 1530.99,
       "stalledCount": 0,
       "securedList": [
+        {
+          "name": "Ford",
+          "types": [
+            "Brand partnership"
+          ],
+          "paidValue": 0,
+          "giftedValue": 0,
+          "securedAt": 1797542409995
+        },
         {
           "name": "Figs - Documentary",
           "types": [
@@ -82,11 +92,18 @@
             "Brand partnership"
           ],
           "daysSinceUpdate": 2
+        },
+        {
+          "name": "We Natal",
+          "types": [
+            "Affiliate"
+          ],
+          "daysSinceUpdate": 0
         }
       ],
       "stalledList": [],
       "dataGaps": {
-        "noValue": 0,
+        "noValue": 1,
         "typeNotNarrowed": 0
       },
       "unknownStatuses": [],
@@ -96,7 +113,7 @@
       "folderId": "90119422900",
       "name": "Dr. Sam Vaive, Sound Birthing",
       "monthsActive": 1.3,
-      "lastActivityAt": 1797009096568,
+      "lastActivityAt": 1797542611647,
       "last28d": {
         "inConversation": 1,
         "dealPending": 0,
@@ -110,7 +127,7 @@
         "total": 250
       },
       "counts": {
-        "outreach": 0,
+        "outreach": 1,
         "inConversation": 1,
         "dealPending": 0,
         "secured": 1
@@ -146,22 +163,22 @@
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.5,
-      "lastActivityAt": 1797289007332,
+      "lastActivityAt": 1797543468211,
       "last28d": {
-        "inConversation": 19,
+        "inConversation": 21,
         "dealPending": 0,
         "secured": 10,
         "total": 120
       },
       "allTime": {
-        "inConversation": 19,
+        "inConversation": 21,
         "dealPending": 0,
         "secured": 10,
         "total": 120
       },
       "counts": {
         "outreach": 0,
-        "inConversation": 19,
+        "inConversation": 21,
         "dealPending": 0,
         "secured": 10
       },
