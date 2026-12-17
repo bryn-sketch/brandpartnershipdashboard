@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:21:59.030Z",
+  "generatedAt": "2026-12-17T01:43:56.928Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -20,7 +20,7 @@
       "folderId": "90118280682",
       "name": "Dr. Tara Harding, Simply You Clinic",
       "monthsActive": 3.7,
-      "lastActivityAt": 1797288827334,
+      "lastActivityAt": 1797457983819,
       "last28d": {
         "inConversation": 12,
         "dealPending": 1,
@@ -81,7 +81,7 @@
           "types": [
             "Brand partnership"
           ],
-          "daysSinceUpdate": 1
+          "daysSinceUpdate": 2
         }
       ],
       "stalledList": [],
