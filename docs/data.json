@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:43:56.928Z",
+  "generatedAt": "2026-12-17T09:26:19.474Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -19,7 +19,7 @@
     {
       "folderId": "90118280682",
       "name": "Dr. Tara Harding, Simply You Clinic",
-      "monthsActive": 3.7,
+      "monthsActive": 3.8,
       "lastActivityAt": 1797457983819,
       "last28d": {
         "inConversation": 12,
@@ -145,7 +145,7 @@
     {
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
-      "monthsActive": 7.4,
+      "monthsActive": 7.5,
       "lastActivityAt": 1797289007332,
       "last28d": {
         "inConversation": 19,
