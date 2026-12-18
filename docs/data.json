@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:16:14.575Z",
+  "generatedAt": "2026-12-18T19:35:36.649Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -163,7 +163,7 @@
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.5,
-      "lastActivityAt": 1797543468211,
+      "lastActivityAt": 1797617944471,
       "last28d": {
         "inConversation": 21,
         "dealPending": 0,
@@ -296,7 +296,7 @@
     {
       "folderId": "90118233729",
       "name": "Katie Johnson, STR Law",
-      "monthsActive": 1,
+      "monthsActive": 1.1,
       "lastActivityAt": 1797349145954,
       "last28d": {
         "inConversation": 4,
@@ -328,7 +328,7 @@
           "types": [
             "Affiliate"
           ],
-          "daysSinceUpdate": 2
+          "daysSinceUpdate": 3
         }
       ],
       "stalledList": [],
