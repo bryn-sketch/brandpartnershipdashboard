@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:03:10.797Z",
+  "generatedAt": "2026-12-19T23:47:06.163Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -91,14 +91,14 @@
           "types": [
             "Brand partnership"
           ],
-          "daysSinceUpdate": 4
+          "daysSinceUpdate": 5
         },
         {
           "name": "We Natal",
           "types": [
             "Affiliate"
           ],
-          "daysSinceUpdate": 1
+          "daysSinceUpdate": 2
         }
       ],
       "stalledList": [],
