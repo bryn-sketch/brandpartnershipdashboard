@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:11:53.344Z",
+  "generatedAt": "2026-12-19T08:58:37.298Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -112,7 +112,7 @@
     {
       "folderId": "90119422900",
       "name": "Dr. Sam Vaive, Sound Birthing",
-      "monthsActive": 1.3,
+      "monthsActive": 1.4,
       "lastActivityAt": 1797542611647,
       "last28d": {
         "inConversation": 1,
