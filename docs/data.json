@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:39:11.087Z",
+  "generatedAt": "2026-12-21T22:26:29.243Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -98,7 +98,7 @@
           "types": [
             "Affiliate"
           ],
-          "daysSinceUpdate": 3
+          "daysSinceUpdate": 4
         }
       ],
       "stalledList": [],
@@ -296,7 +296,7 @@
     {
       "folderId": "90118233729",
       "name": "Katie Johnson, STR Law",
-      "monthsActive": 1.1,
+      "monthsActive": 1.2,
       "lastActivityAt": 1797349145954,
       "last28d": {
         "inConversation": 4,
@@ -328,7 +328,7 @@
           "types": [
             "Affiliate"
           ],
-          "daysSinceUpdate": 5
+          "daysSinceUpdate": 6
         }
       ],
       "stalledList": [],
