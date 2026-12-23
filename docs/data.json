@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T22:50:57.113Z",
+  "generatedAt": "2026-12-23T05:25:31.887Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
-      "inConversation": 37,
+      "inConversation": 38,
       "dealPending": 3,
       "secured": 12,
       "total": 370
     },
     "allTime": {
-      "inConversation": 37,
+      "inConversation": 38,
       "dealPending": 3,
       "secured": 15,
       "total": 1900.99
@@ -19,7 +19,7 @@
     {
       "folderId": "90118280682",
       "name": "Dr. Tara Harding, Simply You Clinic",
-      "monthsActive": 3.9,
+      "monthsActive": 4,
       "lastActivityAt": 1797542995913,
       "last28d": {
         "inConversation": 11,
@@ -113,22 +113,22 @@
       "folderId": "90119422900",
       "name": "Dr. Sam Vaive, Sound Birthing",
       "monthsActive": 1.5,
-      "lastActivityAt": 1797542611647,
+      "lastActivityAt": 1797982368574,
       "last28d": {
-        "inConversation": 1,
+        "inConversation": 2,
         "dealPending": 0,
         "secured": 1,
         "total": 250
       },
       "allTime": {
-        "inConversation": 1,
+        "inConversation": 2,
         "dealPending": 0,
         "secured": 1,
         "total": 250
       },
       "counts": {
         "outreach": 1,
-        "inConversation": 1,
+        "inConversation": 2,
         "dealPending": 0,
         "secured": 1
       },
@@ -162,7 +162,7 @@
     {
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
-      "monthsActive": 7.6,
+      "monthsActive": 7.7,
       "lastActivityAt": 1797617944471,
       "last28d": {
         "inConversation": 21,
