@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-29T06:32:24.252Z",
+  "generatedAt": "2026-12-29T17:00:27.526Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
-      "inConversation": 38,
-      "dealPending": 3,
+      "inConversation": 34,
+      "dealPending": 2,
       "secured": 12,
       "total": 370
     },
     "allTime": {
-      "inConversation": 38,
-      "dealPending": 3,
+      "inConversation": 34,
+      "dealPending": 2,
       "secured": 15,
       "total": 1900.99
     }
@@ -288,52 +288,6 @@
       "stalledList": [],
       "dataGaps": {
         "noValue": 9,
-        "typeNotNarrowed": 0
-      },
-      "unknownStatuses": [],
-      "hasStarted": true
-    },
-    {
-      "folderId": "90118233729",
-      "name": "Katie Johnson, STR Law",
-      "monthsActive": 1.4,
-      "lastActivityAt": 1797349145954,
-      "last28d": {
-        "inConversation": 4,
-        "dealPending": 1,
-        "secured": 0,
-        "total": 0
-      },
-      "allTime": {
-        "inConversation": 4,
-        "dealPending": 1,
-        "secured": 0,
-        "total": 0
-      },
-      "counts": {
-        "outreach": 7,
-        "inConversation": 4,
-        "dealPending": 1,
-        "secured": 0
-      },
-      "securedTypeCounts": {},
-      "paidValueTotal": 0,
-      "giftedValueTotal": 0,
-      "totalValueSecured": 0,
-      "stalledCount": 0,
-      "securedList": [],
-      "pendingList": [
-        {
-          "name": "Hostfully",
-          "types": [
-            "Affiliate"
-          ],
-          "daysSinceUpdate": 13
-        }
-      ],
-      "stalledList": [],
-      "dataGaps": {
-        "noValue": 0,
         "typeNotNarrowed": 0
       },
       "unknownStatuses": [],
