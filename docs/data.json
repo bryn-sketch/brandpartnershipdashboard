@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T13:53:12.289Z",
+  "generatedAt": "2026-12-30T21:08:03.962Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
       "inConversation": 34,
       "dealPending": 2,
-      "secured": 12,
-      "total": 370
+      "secured": 11,
+      "total": 120
     },
     "allTime": {
       "inConversation": 34,
@@ -117,8 +117,8 @@
       "last28d": {
         "inConversation": 2,
         "dealPending": 0,
-        "secured": 1,
-        "total": 250
+        "secured": 0,
+        "total": 0
       },
       "allTime": {
         "inConversation": 2,
@@ -163,7 +163,7 @@
       "folderId": "90117930542",
       "name": "Dr. Sirisha Vadali, Vadali MD",
       "monthsActive": 7.9,
-      "lastActivityAt": 1797617944471,
+      "lastActivityAt": 1798654843916,
       "last28d": {
         "inConversation": 21,
         "dealPending": 0,
