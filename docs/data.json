@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:50:45.729Z",
+  "generatedAt": "2027-01-01T21:38:33.076Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -45,7 +45,7 @@
       "paidValueTotal": 250,
       "giftedValueTotal": 0,
       "totalValueSecured": 250,
-      "stalledCount": 0,
+      "stalledCount": 1,
       "securedList": [
         {
           "name": "Mommy Care Kit",
@@ -58,7 +58,13 @@
         }
       ],
       "pendingList": [],
-      "stalledList": [],
+      "stalledList": [
+        {
+          "name": "Michigan Maternal Infant Health Summit 2027",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        }
+      ],
       "dataGaps": {
         "noValue": 0,
         "typeNotNarrowed": 0
@@ -98,7 +104,7 @@
       "paidValueTotal": 0,
       "giftedValueTotal": 120,
       "totalValueSecured": 120,
-      "stalledCount": 13,
+      "stalledCount": 14,
       "securedList": [
         {
           "name": "Create & Cultivate Art Basel Dinner",
@@ -194,17 +200,17 @@
       "pendingList": [],
       "stalledList": [
         {
+          "name": "KINSYN",
+          "status": "in communication",
+          "daysSinceUpdate": 22
+        },
+        {
           "name": "100 Women Davos Event",
           "status": "in communication",
           "daysSinceUpdate": 21
         },
         {
           "name": "Speaker Consideration: Elite Private Wealth Summit",
-          "status": "in communication",
-          "daysSinceUpdate": 21
-        },
-        {
-          "name": "KINSYN",
           "status": "in communication",
           "daysSinceUpdate": 21
         },
@@ -240,6 +246,11 @@
         },
         {
           "name": "Longevity Docs",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "DriveShop",
           "status": "in communication",
           "daysSinceUpdate": 21
         },
