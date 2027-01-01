@@ -1,114 +1,21 @@
 {
-  "generatedAt": "2026-12-31T21:15:28.111Z",
+  "generatedAt": "2027-01-01T05:58:22.985Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
-      "inConversation": 34,
-      "dealPending": 2,
-      "secured": 11,
+      "inConversation": 23,
+      "dealPending": 0,
+      "secured": 10,
       "total": 120
     },
     "allTime": {
-      "inConversation": 34,
-      "dealPending": 2,
-      "secured": 15,
-      "total": 1900.99
+      "inConversation": 23,
+      "dealPending": 0,
+      "secured": 11,
+      "total": 370
     }
   },
   "clients": [
-    {
-      "folderId": "90118280682",
-      "name": "Dr. Tara Harding, Simply You Clinic",
-      "monthsActive": 4.2,
-      "lastActivityAt": 1797542995913,
-      "last28d": {
-        "inConversation": 11,
-        "dealPending": 2,
-        "secured": 1,
-        "total": 0
-      },
-      "allTime": {
-        "inConversation": 11,
-        "dealPending": 2,
-        "secured": 4,
-        "total": 1530.99
-      },
-      "counts": {
-        "outreach": 0,
-        "inConversation": 11,
-        "dealPending": 2,
-        "secured": 4
-      },
-      "securedTypeCounts": {
-        "Brand partnership": 1,
-        "Gifting": 3
-      },
-      "paidValueTotal": 0,
-      "giftedValueTotal": 1530.99,
-      "totalValueSecured": 1530.99,
-      "stalledCount": 0,
-      "securedList": [
-        {
-          "name": "Ford",
-          "types": [
-            "Brand partnership"
-          ],
-          "paidValue": 0,
-          "giftedValue": 0,
-          "securedAt": 1797542409995
-        },
-        {
-          "name": "Figs - Documentary",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 1320,
-          "securedAt": null
-        },
-        {
-          "name": "KissKind Coffee Tumbler",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 35.99,
-          "securedAt": null
-        },
-        {
-          "name": "Dermaflash ",
-          "types": [
-            "Gifting"
-          ],
-          "paidValue": 0,
-          "giftedValue": 175,
-          "securedAt": null
-        }
-      ],
-      "pendingList": [
-        {
-          "name": "Femasys",
-          "types": [
-            "Brand partnership"
-          ],
-          "daysSinceUpdate": 16
-        },
-        {
-          "name": "We Natal",
-          "types": [
-            "Affiliate"
-          ],
-          "daysSinceUpdate": 13
-        }
-      ],
-      "stalledList": [],
-      "dataGaps": {
-        "noValue": 1,
-        "typeNotNarrowed": 0
-      },
-      "unknownStatuses": [],
-      "hasStarted": true
-    },
     {
       "folderId": "90119422900",
       "name": "Dr. Sam Vaive, Sound Birthing",
@@ -191,7 +98,7 @@
       "paidValueTotal": 0,
       "giftedValueTotal": 120,
       "totalValueSecured": 120,
-      "stalledCount": 0,
+      "stalledCount": 13,
       "securedList": [
         {
           "name": "Create & Cultivate Art Basel Dinner",
@@ -285,7 +192,73 @@
         }
       ],
       "pendingList": [],
-      "stalledList": [],
+      "stalledList": [
+        {
+          "name": "100 Women Davos Event",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Speaker Consideration: Elite Private Wealth Summit",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "KINSYN",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "A4M Women's Health Summit",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "A4M Longevity SpringFest",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "SF HealthTech Summit",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Younger 2027",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "A4M Longevity Fest",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Longevity Global Summit",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Longevity Docs",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Human Longevity (HLI)",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Global Longevity Association",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        },
+        {
+          "name": "Alloy Women's Health",
+          "status": "in communication",
+          "daysSinceUpdate": 21
+        }
+      ],
       "dataGaps": {
         "noValue": 9,
         "typeNotNarrowed": 0
