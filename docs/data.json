@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:38:33.076Z",
+  "generatedAt": "2027-01-02T05:28:42.285Z",
   "updateIntervalHours": 3,
   "allClientTotals": {
     "last28d": {
@@ -200,72 +200,72 @@
       "pendingList": [],
       "stalledList": [
         {
+          "name": "100 Women Davos Event",
+          "status": "in communication",
+          "daysSinceUpdate": 22
+        },
+        {
+          "name": "Speaker Consideration: Elite Private Wealth Summit",
+          "status": "in communication",
+          "daysSinceUpdate": 22
+        },
+        {
           "name": "KINSYN",
           "status": "in communication",
           "daysSinceUpdate": 22
         },
         {
-          "name": "100 Women Davos Event",
-          "status": "in communication",
-          "daysSinceUpdate": 21
-        },
-        {
-          "name": "Speaker Consideration: Elite Private Wealth Summit",
-          "status": "in communication",
-          "daysSinceUpdate": 21
-        },
-        {
           "name": "A4M Women's Health Summit",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "A4M Longevity SpringFest",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "SF HealthTech Summit",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "Younger 2027",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "A4M Longevity Fest",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "Longevity Global Summit",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "Longevity Docs",
           "status": "in communication",
-          "daysSinceUpdate": 21
-        },
-        {
-          "name": "DriveShop",
-          "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "Human Longevity (HLI)",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "Global Longevity Association",
           "status": "in communication",
-          "daysSinceUpdate": 21
+          "daysSinceUpdate": 22
         },
         {
           "name": "Alloy Women's Health",
+          "status": "in communication",
+          "daysSinceUpdate": 22
+        },
+        {
+          "name": "DriveShop",
           "status": "in communication",
           "daysSinceUpdate": 21
         }
